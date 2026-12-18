@@ -1,0 +1,125 @@
+{
+  "id": "lego-brick",
+  "family": "game-and-retro",
+  "title": "Brick toy",
+  "tagline": "Everything built from studded bricks and plates, glossy plastic, on a baseplate.",
+  "best": "Playful explainers, build-up stories.",
+  "avoid": "Organic subjects.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js (instanced boxes + cylinders)",
+    "Blender"
+  ],
+  "cost": "free, local",
+  "motion": "Bricks fall in and snap one by one from the bottom up with a tiny bounce; the build-up is the animation.",
+  "rules": [
+    "Glossy plastic (roughness 0.28).",
+    "Studs on every top.",
+    "Primary colours.",
+    "Baseplate grid.",
+    "Every landing makes a short click plus a soft thud; building bottom-up makes the clicks rise in pitch with height.",
+    "Studs are instanced cylinders. Several hundred bricks stay smooth that way.",
+    "End with a three-beep countdown and a lift-off: the finished toy is the payoff."
+  ],
+  "pitfalls": [
+    "Use instancing or previews become slow.",
+    "Do not use real brand names or logos.",
+    "A silent build-up feels dead. Put the snap sounds on the same frames as the landings."
+  ],
+  "sources": [
+    "its-applied-ai: Lego-style",
+    "its-applied-ai.com/r/styles #40 \"Lego Style\" (paper plane world)"
+  ],
+  "sourceEntry": 40,
+  "authorTested": false,
+  "inferred": false,
+  "studies": [
+    "brick-rocket"
+  ],
+  "direction": {
+    "concept": "You could build this. Fuel is translucent round plates, staging is the click of two parts coming apart.",
+    "palette": [
+      {
+        "hex": "#f2f1ea",
+        "use": "white bricks"
+      },
+      {
+        "hex": "#cf1f22",
+        "use": "red"
+      },
+      {
+        "hex": "#1463b8",
+        "use": "sea and Earth"
+      },
+      {
+        "hex": "#f6c518",
+        "use": "yellow"
+      },
+      {
+        "hex": "#23242a",
+        "use": "black rings"
+      },
+      {
+        "hex": "#2f9a44",
+        "use": "land and baseplate"
+      },
+      {
+        "hex": "#2e9bff",
+        "use": "clear blue"
+      },
+      {
+        "hex": "#ff7a1a",
+        "use": "clear orange"
+      }
+    ],
+    "type": "Arial Black on printed tile shapes; captions white with a dark outline, 48 px.",
+    "light": "Warm key from the upper left with a soft shadow, pale sky fill, a small highlight on every stud.",
+    "material": "ABS plastic at roughness 0.28 with a thin gap between bricks. Studs on every top face. No brand name on the studs.",
+    "camera": "35 degree lens at toy height, small pushes. A 2 % push runs under every beat.",
+    "transition": "Cut, then the new set snaps together.",
+    "sound": "Pulse bed at 120 bpm, a click per layer that rises in pitch with height.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Green baseplate, red lattice tower, small truck",
+        "action": "The rocket assembles in 20 layers while a STEP counter runs",
+        "camera": "Slow 2 % push, then a 2 unit push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Yellow room, rocket close up",
+        "action": "The front bricks fly off, clear blue and orange rounds stack up inside to nine tenths",
+        "camera": "Push from 27 to 18 units"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Baseplate again",
+        "action": "Round bricks tumble out as smoke, tags DOWN and UP clip on",
+        "camera": "Tilts up"
+      },
+      {
+        "beat": "turn",
+        "shot": "Blue sea of studs, brick clouds",
+        "action": "White single bricks mark the path behind the rocket",
+        "camera": "Follows to the right"
+      },
+      {
+        "beat": "staging",
+        "shot": "Night, loose studs as stars",
+        "action": "CLICK! - the stages separate at the black plate, bricks rattle",
+        "camera": "Slow pull back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth built in layers with studs, ring of yellow bricks",
+        "action": "The upper stage rides the ring",
+        "camera": "Slow 2 % push"
+      }
+    ]
+  }
+}

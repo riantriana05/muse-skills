@@ -1,0 +1,102 @@
+{
+  "id": "stat-reveal",
+  "family": "data-and-charts",
+  "title": "Stat reveal",
+  "tagline": "One giant number with a unit, backed by a crowd of icons that makes the scale physical.",
+  "best": "A single shocking figure.",
+  "avoid": "Two or more competing numbers.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames (HTML + GSAP)"
+  ],
+  "cost": "free, local",
+  "motion": "The number counts up with an ease-out and lands on a tiny overshoot. Icons fill rows left to right; the highlighted ones pop.",
+  "rules": [
+    "Number is at least 30% of the frame width.",
+    "A plain-words comparison under the number.",
+    "Icons are simple and all the same shape."
+  ],
+  "pitfalls": [
+    "The comparison must be checked and sourced.",
+    "Do not let the counting animation run longer than the sentence that introduces it."
+  ],
+  "sources": [
+    "Finn notes: Crowd Statistic",
+    "its-applied-ai: Stat Reveal"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A billboard that does arithmetic with rockets. A hundred tiny copies obey the number above them.",
+    "palette": [
+      {
+        "hex": "#f4d03f",
+        "use": "field"
+      },
+      {
+        "hex": "#1a1a1a",
+        "use": "number and crowd"
+      },
+      {
+        "hex": "#e8402a",
+        "use": "fuel, flame, emphasis"
+      },
+      {
+        "hex": "#1f6feb",
+        "use": "oxygen and sea"
+      },
+      {
+        "hex": "#fffaf0",
+        "use": "the hero and land"
+      }
+    ],
+    "type": "Impact number, 260 to 340 px, plain sentence in Segoe UI bold below it.",
+    "light": "Flat poster colour, no light and no shadow.",
+    "material": "Flat silkscreen colour. Crowd is solid black, only the hero has an outline and colour.",
+    "camera": "Fixed view with a slow 2 % push per beat.",
+    "transition": "Posters rise, 0.3 s.",
+    "sound": "Epic drums at 110 bpm, boom when the number lands.",
+    "hero": 6.8,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "200 km across the full width, hero on a line",
+        "action": "Tiny rockets hop left and right of it",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "90% over five rows of twenty",
+        "action": "Rockets colour in one by one, red fuel and blue oxygen, ten stay black",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "UP over three rows of ten",
+        "action": "Each rocket lights at its own moment and leaves, red arrows push down along the bottom",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "turn",
+        "shot": "Degrees counter to 62",
+        "action": "The crowd leans over in a wave from left to right",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "staging",
+        "shot": "2 becomes 1",
+        "action": "Every lower stage drops at once and tumbles, the upper halves climb",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "7.8 over a blue globe",
+        "action": "Twenty-four stages chase each other around the Earth, the hero leads",
+        "camera": "Slow 2 % push, hold"
+      }
+    ]
+  }
+}

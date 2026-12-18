@@ -1,0 +1,106 @@
+{
+  "id": "probability-physics",
+  "family": "data-and-charts",
+  "title": "Probability & physics sim",
+  "tagline": "Thousands of simulated paths fan out and the pile becomes the distribution.",
+  "best": "Risk, randomness, \"what are the odds\" topics.",
+  "avoid": "Anything that needs one exact number.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js + Rapier or matter.js",
+    "plain Canvas particles"
+  ],
+  "cost": "free, local",
+  "motion": "Fixed-step simulation, drawn with motion trails. Slow the clock when the pile starts to form.",
+  "rules": [
+    "Dark background, translucent paths with additive blending.",
+    "One highlighted path in a warm colour.",
+    "End on the histogram, not on the chaos."
+  ],
+  "pitfalls": [
+    "Seed the random generator and use a fixed timestep, or every render differs.",
+    "Cap path count so previews stay fast."
+  ],
+  "sources": [
+    "its-applied-ai style list (Galton board / marble run entries)"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "Nothing is drawn, everything is counted. The rocket is a cloud of points and the answer appears as the one run that does not fall back.",
+    "palette": [
+      {
+        "hex": "#07070d",
+        "use": "void"
+      },
+      {
+        "hex": "#5a96ff",
+        "use": "ordinary runs"
+      },
+      {
+        "hex": "#ffc04d",
+        "use": "the run that matters"
+      },
+      {
+        "hex": "#4fc3ff",
+        "use": "oxygen"
+      },
+      {
+        "hex": "#ff6b57",
+        "use": "nose and fins"
+      },
+      {
+        "hex": "#6a7090",
+        "use": "notes"
+      }
+    ],
+    "type": "Consolas, small notes top left, caption 43 px.",
+    "light": "Additive blending: density is brightness.",
+    "material": "2 to 4 px square points and 2 px translucent lines.",
+    "camera": "Fixed view with a slow 2 % push per beat.",
+    "transition": "Crossfade, 0.36 s.",
+    "sound": "Pulse at 108 bpm, sparkle at 90%.",
+    "hero": 14.8,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Scattered points over a dotted floor",
+        "action": "2600 points fall into place as the rocket",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Point rocket left, 10 x 10 grid right",
+        "action": "Dots drop into the grid until 90 are coloured, the tanks inside light with them",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Rocket over a floor line",
+        "action": "2200 gas particles spray down and scatter off the ground, equal arrows up and down",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "turn",
+        "shot": "One launch point at the lower left",
+        "action": "160 trajectories with different lean fan out, one yellow path carries the rocket",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "staging",
+        "shot": "Point cloud on a diagonal, two meters below",
+        "action": "The lower half loses its shape and drifts off, the acceleration meter climbs",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth with 260 shots from one mountain",
+        "action": "Slow ones fall back and stack up in the histogram, one closes a circle and gets the last bar",
+        "camera": "Slow 2 % push, hold"
+      }
+    ]
+  }
+}

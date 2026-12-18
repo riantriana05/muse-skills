@@ -1,0 +1,27 @@
+name: exact_design_character_video
+title: Exact Design Character Video
+description: Animate a user supplied character without changing its design by proving design and motion before a full render and routing exact design work to a copy ready image to video prompt pack.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d88bd792-43a6-8264-9174-b43875cb22ed
+  - message:ec71725d-4910-8693-acb7-ec18725cd82c
+  - message:8469e251-964d-819e-addc-585ef21b4daa
+  - message:efbbdd7d-e98f-8c35-9d9f-d27b53fe3214
+  - message:b68cd659-da30-8b69-bdfd-577989936b15
+  - message:f1f75306-cdef-8c67-8e0c-0a9dafb44a2e
+  - message:be2d1040-3d66-8610-9f83-ea1f9a211d65
+  - message:28ce6cb4-8918-8107-b8f8-d5f1195f3d3f
+  - message:9a9c1ea0-218c-888a-994a-7df5fec6230e
+  - message:8f81c995-5101-880a-a83d-d656b6f12e7f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 5 exact design character video requests, zero full videos are rendered from a redraw the user has not approved in a still frame, zero full cut out videos are rendered without a short motion test the user has seen, and every prompt pack is delivered first time as labelled clip headings with one copy ready code block per clip and no interleaved explanation or translation, versus 3 rejected redraws, 1 approved frame followed by a rejected stiff full video, and 3 copy paste format corrections on 2026-12-16.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-16 the user asked for two supplied doodle characters with the design kept the same and dialogue between them (message:d88bd792-43a6-8264-9174-b43875cb22ed), repeated that the design should match the sent image (message:ec71725d-4910-8693-acb7-ec18725cd82c), then rejected the redrawn result as not matching the image (message:8469e251-964d-819e-addc-585ef21b4daa) and confirmed everything was wrong (message:efbbdd7d-e98f-8c35-9d9f-d27b53fe3214). A frame built from the original lines was approved (message:b68cd659-da30-8b69-bdfd-577989936b15) but the full cut out video from that frame was rejected as very bad (message:f1f75306-cdef-8c67-8e0c-0a9dafb44a2e), showing frame approval does not prove motion. The user then chose a multi clip prompt pack for a tool limited to 10 to 15 seconds per clip (message:be2d1040-3d66-8610-9f83-ea1f9a211d65). The same day, prompt packs needed three format corrections, first to send only what can be copied (message:28ce6cb4-8918-8107-b8f8-d5f1195f3d3f), then to arrange it properly with labels (message:9a9c1ea0-218c-888a-994a-7df5fec6230e), then again to send only copy paste material (message:8f81c995-5101-880a-a83d-d656b6f12e7f). Skill search returns acting, rigging and vertical video packs that cover lively motion and QA, but none covers exact design routing, motion proof before a full render, or copy ready prompt pack presentation, so this new managed skill covers only that method.'
+  review_after: 2027-01-16T01:06:00.000000+00:00
+  reviewed_at: 2026-12-17T01:06:00.000000+00:00

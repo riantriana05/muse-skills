@@ -1,0 +1,115 @@
+{
+  "id": "stickman",
+  "family": "flat-and-sticker",
+  "title": "Stickman",
+  "tagline": "2.5D stickman: a real perspective ground and painted backdrops that parallax, ink-drawn stick people standing in it as billboards, a camera that moves.",
+  "best": "Fast faceless storytelling and humour.",
+  "avoid": "Anything that needs realistic emotion.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js (planes + canvas textures)",
+    "Canvas 2D for the ink line and faces",
+    "HyperFrames for captions"
+  ],
+  "cost": "free, local",
+  "motion": "The camera dollies slowly during dialogue and whip-pans on the big beat. People are redrawn with a wobbling ink line at 8 to 12 fps while the camera and the rest of the world run at the full frame rate. Reaction beats are exaggerated: eyes widen, brows jump, mouth opens.",
+  "rules": [
+    "People are drawn on a canvas (thick round-capped limbs, one big head, a face made of 3 to 5 strokes) and placed in a 3D scene as upright billboards, so the camera can move past them.",
+    "The ground is a real plane in perspective with a path; sky, clouds, mountains and hills sit at different depths and shift at different speeds.",
+    "Speech bubbles are hand-drawn ovals with a tail pointing at the speaker, drawn last on top.",
+    "Black ink on a bright, simple world. The characters stay simple; the set carries the detail."
+  ],
+  "pitfalls": [
+    "Side-on flat stickman is the 2D version. If the brief says 2.5D do not flatten the world.",
+    "Keep camera tilt under about 12 degrees or billboards start to look like cardboard.",
+    "Check bubble overlap and the tail draw order in stills before rendering."
+  ],
+  "sources": [
+    "directing-stickman-videos (external skill, link only)",
+    "its-applied-ai.com/r/styles #42 \"Stickman\" (rocket launch)"
+  ],
+  "sourceEntry": 42,
+  "authorTested": false,
+  "inferred": false,
+  "studies": [
+    "stick-launch"
+  ],
+  "direction": {
+    "concept": "Two friends watch a launch. One asks, the other explains, and both end up standing on the planet they were talking about.",
+    "palette": [
+      {
+        "hex": "#63bdf2",
+        "use": "sky"
+      },
+      {
+        "hex": "#8fce6b",
+        "use": "grass"
+      },
+      {
+        "hex": "#ecd3a0",
+        "use": "path"
+      },
+      {
+        "hex": "#e5483a",
+        "use": "rocket and key arrows"
+      },
+      {
+        "hex": "#ffc83a",
+        "use": "helmet"
+      },
+      {
+        "hex": "#10163c",
+        "use": "space"
+      }
+    ],
+    "type": "Segoe Print, 45 px captions with a dark outline. Bubbles are hand-drawn ovals with a tail.",
+    "light": "Flat daylight. Each figure has an oval shadow on the ground so it stands in the scene.",
+    "material": "Black ink line of 9 px on paper-white heads; sets are painted flats with a thin dark edge.",
+    "camera": "Perspective camera at eye height: dolly in during talk, tilt up at lift-off, whip pan between beats.",
+    "transition": "Whip pan, 0.4 s.",
+    "sound": "Lo-fi bed at 108 bpm, boings on reactions.",
+    "hero": 10.4,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Path leading to the rocket, hills and mountains in four depths, two people at the sides",
+        "action": "The left one points and asks to orbit?, the helmet one turns around",
+        "camera": "Slow dolly toward the rocket"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Closer, open rocket on a red circle, people small at its feet",
+        "action": "They watch the tanks fill, 90% is written in the sky",
+        "camera": "Push in from 24 to 16 units"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Back behind the people",
+        "action": "gas down! - both throw their arms up, round clouds roll at them, hats shake",
+        "camera": "Camera recoils, then tilts up"
+      },
+      {
+        "beat": "turn",
+        "shot": "Same field, rocket high up",
+        "action": "The helmet one points along the sky: sideways!",
+        "camera": "Pan follows the rocket"
+      },
+      {
+        "beat": "staging",
+        "shot": "Space, the rocket is large on a diagonal",
+        "action": "A small astronaut waves at the falling tank: bye, tank!",
+        "camera": "Slow orbit of 10 degrees"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Small Earth with both people standing on top",
+        "action": "They turn their heads after the capsule that passes over them",
+        "camera": "Slow pull back"
+      }
+    ]
+  }
+}

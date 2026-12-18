@@ -1,0 +1,109 @@
+{
+  "id": "cartoon-explainer",
+  "family": "flat-and-sticker",
+  "title": "Cartoon explainer",
+  "tagline": "Thick black outlines, a face on the subject, bouncy sky, speech bubble.",
+  "best": "Kids, finance for beginners, lighthearted topics.",
+  "avoid": "Serious or premium subjects.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "SVG or Canvas"
+  ],
+  "cost": "free, local",
+  "motion": "Squash and stretch on every entrance. Blink every 2 to 4 s. Bubbles pop in with a 4-frame scale overshoot.",
+  "rules": [
+    "9 px outline everywhere.",
+    "Eyes are big, pupils track the action.",
+    "Saturated sky gradient."
+  ],
+  "pitfalls": [
+    "If outlines are different widths it looks broken.",
+    "Keep faces simple."
+  ],
+  "sources": [
+    "its-applied-ai cartoon entries",
+    "ClaudeAnimationBase",
+    "its-applied-ai.com/r/styles #7 \"Cartoon Explainer\" (Claude Animation Base, https://github.com/JohnHeibel/ClaudeAnimationBase)"
+  ],
+  "sourceEntry": 7,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The rocket tells its own story. The window is an eye, the hull below it has a mouth, and the dropped tank gets one sad last look.",
+    "palette": [
+      {
+        "hex": "#2fa4ff",
+        "use": "sky"
+      },
+      {
+        "hex": "#6fcf5a",
+        "use": "hills"
+      },
+      {
+        "hex": "#ff4d42",
+        "use": "nose, fins"
+      },
+      {
+        "hex": "#ffd23f",
+        "use": "sun, stars, key words"
+      },
+      {
+        "hex": "#1b1b24",
+        "use": "outline"
+      },
+      {
+        "hex": "#4a3f9a",
+        "use": "high sky"
+      }
+    ],
+    "type": "Comic Sans MS bold with a 9 px dark outline. Bubbles are white ovals with a tail at the speaker.",
+    "light": "No light source, one darker band on the right side of every body.",
+    "material": "Flat fills inside a 9 px outline that is the same weight on every object, near or far.",
+    "camera": "Locked, squash and stretch does the work.",
+    "transition": "Horizontal blinds in the next sky colour, 0.4 s.",
+    "sound": "Pulse bed at 118 bpm, boings for bubbles, pop for faces.",
+    "hero": 10.4,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Green hill, sun and one cloud, rocket in the middle",
+        "action": "It blinks, looks up and asks Orbit?",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Orange sky, red fuel pump with a hose to the hull",
+        "action": "Cheeks fill with the tanks, So full!, red 90%",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Hill with round clouds bursting left and right",
+        "action": "Eye wide open, mouth round, WAAAH!, body stretches 8% on lift-off",
+        "camera": "Shake 8 px"
+      },
+      {
+        "beat": "turn",
+        "shot": "Dusk gradient, stars, two clouds",
+        "action": "Speed lines, rocket leans over, Wheee!",
+        "camera": "Clouds pass to the left"
+      },
+      {
+        "beat": "staging",
+        "shot": "Night blue",
+        "action": "The lower part wears a sad face and says Bye!, the eye looks back at it",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth with a face in the centre, dotted ring",
+        "action": "The capsule circles, I made it! points at it, the Earth smiles after it",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

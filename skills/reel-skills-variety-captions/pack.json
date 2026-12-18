@@ -1,0 +1,106 @@
+{
+  "id": "variety-captions",
+  "family": "flat-and-sticker",
+  "title": "Variety-show captions",
+  "tagline": "Huge rounded text with layered outlines, stickers, bursts and a sound-effect word.",
+  "best": "Reactions, comedy, anything where the caption IS the content.",
+  "avoid": "Serious or premium topics.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas or CSS text-stroke layers"
+  ],
+  "cost": "free, local",
+  "motion": "Captions pop in with an overshoot, wiggle 2 degrees, and are replaced on the next phrase. Bursts flash for 4 frames.",
+  "rules": [
+    "Outline in two layers (dark inner, white outer).",
+    "Gradient fill on the main word.",
+    "Pastel dotted background."
+  ],
+  "pitfalls": [
+    "Do not stack more than two caption groups at once.",
+    "Stay out of the platform UI zones."
+  ],
+  "sources": [
+    "mg-styles-15 variety captions"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A Japanese variety show editor cuts a space documentary. The subtitle is the loudest thing on screen and it is always on the side of the rocket.",
+    "palette": [
+      {
+        "hex": "#ff7ac0",
+        "use": "question pink"
+      },
+      {
+        "hex": "#ffd97a",
+        "use": "full yellow"
+      },
+      {
+        "hex": "#ffab8f",
+        "use": "ignition coral"
+      },
+      {
+        "hex": "#9fd2ff",
+        "use": "sky blue"
+      },
+      {
+        "hex": "#e2d6ff",
+        "use": "lilac"
+      },
+      {
+        "hex": "#3a2358",
+        "use": "inner outline"
+      }
+    ],
+    "type": "Arial Rounded / Arial Black. Fill, 10 px dark outline, 20 px white outline, soft shadow. The key word gets a two-tone gradient.",
+    "light": "None. Pastel field with a moving polka dot.",
+    "material": "Sticker look: white border on rocket, Earth and words.",
+    "camera": "Locked; words wiggle by 2 degrees.",
+    "transition": "Hard cut with a four-frame burst.",
+    "sound": "Pulse bed at 128 bpm, boing or pop on every phrase.",
+    "hero": 10.5,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Pink dots, rocket with a small worried face",
+        "action": "ORBIT?? bounces in, question marks pop on both sides",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Yellow dots, open rocket",
+        "action": "90% swells with the tanks, FULL!! lands when they are full",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Coral burst rays",
+        "action": "WHOOOSH!! stretches across the top, round clouds jump out",
+        "camera": "Shake 6 px"
+      },
+      {
+        "beat": "turn",
+        "shot": "Blue dots",
+        "action": "The rocket leans and so does the word LEEEAN~, hearts mark the path, a triple arrow points right",
+        "camera": "Dots scroll left"
+      },
+      {
+        "beat": "staging",
+        "shot": "Lilac dots",
+        "action": "POP! at the joint, the lower stage drifts with a small so light~ next to the other",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Mint dots, Earth with blushing cheeks",
+        "action": "The capsule circles in a ring of hearts, YAY! bounces",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

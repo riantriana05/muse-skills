@@ -1,0 +1,102 @@
+{
+  "id": "bauhaus-beat",
+  "family": "flat-and-sticker",
+  "title": "Bauhaus beat",
+  "tagline": "Circle, triangle and square in primaries on a strict grid; the beat counter fills with the music.",
+  "best": "Music-led edits, design topics, rhythm.",
+  "avoid": "Content that needs detail.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "beat times from your audio"
+  ],
+  "cost": "free, local",
+  "motion": "Shapes snap to grid positions on the beat and rotate in 15-degree steps. Nothing eases on the beat; it lands.",
+  "rules": [
+    "Red, yellow, blue, black on cream.",
+    "Hard 60 px grid.",
+    "Black rules and a small caption."
+  ],
+  "pitfalls": [
+    "Beat detection must come from the actual track.",
+    "Do not add gradients."
+  ],
+  "sources": [
+    "mg-styles-15 bauhaus"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A stage design by a metronome. Circle, triangle and square play rocket, flame, tank, horizon and Earth.",
+    "palette": [
+      {
+        "hex": "#f1e6cf",
+        "use": "cream"
+      },
+      {
+        "hex": "#d8291f",
+        "use": "red"
+      },
+      {
+        "hex": "#f3b61f",
+        "use": "yellow"
+      },
+      {
+        "hex": "#1f4fa3",
+        "use": "blue"
+      },
+      {
+        "hex": "#16130f",
+        "use": "black"
+      }
+    ],
+    "type": "Century Gothic, lower case only, captions in a ruled box. One number at 110 px.",
+    "light": "Flat ink on paper, no light source.",
+    "material": "Flat printed ink with a light paper grain.",
+    "camera": "Fixed view with a slow 2 % push per beat. Everything snaps to the grid.",
+    "transition": "Cut exactly on the downbeat.",
+    "sound": "Pulse bed at 120 bpm is the clock. Eight squares at the bottom fill with the beat, thuds only on one.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Yellow circle, rocket of triangle, square and circle, blue ground bar",
+        "action": "A new piece lands on every beat until the rocket is complete",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Yellow field with a cream column for the open rocket, 2 x 5 squares",
+        "action": "One square per half beat changes colour, nine in total",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Blue circle behind the rocket, black ground bar",
+        "action": "Circles roll out left and right, the rocket climbs one grid step per beat",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "turn",
+        "shot": "Blue field, concentric yellow and red horizon",
+        "action": "The rocket turns 15 degrees on each beat until it lies flat, a black arrow lands",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "staging",
+        "shot": "Field cut on the diagonal, red over black",
+        "action": "On the beat the halves jump apart by one grid step, then drift",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Cream, Earth as a blue circle with a triangle, a circle and a square as continents",
+        "action": "The capsule steps round a black ring",
+        "camera": "Slow 2 % push"
+      }
+    ]
+  }
+}

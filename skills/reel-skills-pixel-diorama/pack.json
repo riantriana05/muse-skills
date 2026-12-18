@@ -1,0 +1,114 @@
+{
+  "id": "pixel-diorama",
+  "family": "game-and-retro",
+  "title": "Pixel diorama",
+  "tagline": "A floating isometric island built from blocks, drawn at 160 × 284 and snapped to the palette.",
+  "best": "Places, systems, \"tiny world\" stories.",
+  "avoid": "Fast action.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "bitmap type (kit/pixel-font.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "iso projection + palette quantiser"
+  ],
+  "cost": "free, local",
+  "motion": "Blocks pop up in a wave from the centre. Tiny parts loop at 6 fps. The island bobs one pixel up and down.",
+  "rules": [
+    "Three face tones per block.",
+    "Limited palette, integer scale.",
+    "Clouds are rectangles."
+  ],
+  "pitfalls": [
+    "Plan the grid first, or the isometric edges alias badly."
+  ],
+  "sources": [
+    "its-applied-ai: Pixel Diorama"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A pocket world. Fuel, smoke, sea and planet are all stacked from one kind of cube.",
+    "palette": [
+      {
+        "hex": "#a5d65a",
+        "use": "meadow"
+      },
+      {
+        "hex": "#4a9be8",
+        "use": "sea and oxygen"
+      },
+      {
+        "hex": "#ef8354",
+        "use": "fuel and fins"
+      },
+      {
+        "hex": "#ffcf6b",
+        "use": "sand light"
+      },
+      {
+        "hex": "#b9c4d9",
+        "use": "hull side"
+      },
+      {
+        "hex": "#fff4dc",
+        "use": "hull top"
+      },
+      {
+        "hex": "#3b3a6e",
+        "use": "night slab"
+      },
+      {
+        "hex": "#1b1a33",
+        "use": "outline"
+      }
+    ],
+    "type": "Bitmap font, captions in framed boxes, tags with a dark outline.",
+    "light": "Fixed: top 100%, left 80%, right 62%. A dithered sky gradient behind.",
+    "material": "180 x 320 native pixels at exactly 4x. No half pixels, no rotation of blocks.",
+    "camera": "Fixed isometric view, the island bobs by one pixel.",
+    "transition": "Blocks fall in and out, 0.36 s.",
+    "sound": "Chip bed at 108 bpm, one blip per wave of blocks.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Meadow island with block trees, rocket in the middle",
+        "action": "The island pops up from the centre outward, ORBIT? on top",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Checker floor, ten big cubes in front of the rocket",
+        "action": "Nine cubes turn blue or orange, 90% counts beside them",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Meadow breaking up into grey smoke cubes",
+        "action": "Cubes jump outward in a ring, DOWN left, UP right",
+        "camera": "Fixed, 1 px shake"
+      },
+      {
+        "beat": "turn",
+        "shot": "Half land, half sea below",
+        "action": "Rocket of blocks lies on its side, white cubes mark the path",
+        "camera": "World scrolls diagonally"
+      },
+      {
+        "beat": "staging",
+        "shot": "Violet dusk",
+        "action": "The lower part sinks block by block, the upper one flies on, DROP and LIGHTER",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Voxel Earth with a ring of white cubes",
+        "action": "The Earth turns in steps, the capsule rides the ring",
+        "camera": "Fixed"
+      }
+    ]
+  }
+}

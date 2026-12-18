@@ -1,0 +1,108 @@
+{
+  "id": "terrain-flyover",
+  "family": "3d-and-cinematic",
+  "title": "Terrain flyover",
+  "tagline": "A big gradient sky with a sun disc, layered fog ridges in atmospheric perspective, a tiny focal subject.",
+  "best": "Scale, journey, landscape, big-picture openers.",
+  "avoid": "Detail work.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Blender, Three.js, or layered 2D ridges"
+  ],
+  "cost": "free, local",
+  "motion": "Parallax: far ridges move 0.2x, near ridges 1x. The sun does not move.",
+  "rules": [
+    "Each ridge is lighter and warmer in the distance.",
+    "One focal point on a thirds line.",
+    "Wide letter-spaced caption."
+  ],
+  "pitfalls": [
+    "Banding in the sky: add grain."
+  ],
+  "sources": [
+    "Finn notes G02"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The longest possible view. A day passes in 24 seconds, and the horizon turns out to be round.",
+    "palette": [
+      {
+        "hex": "#c77a78",
+        "use": "dawn"
+      },
+      {
+        "hex": "#ffd3a0",
+        "use": "sun haze"
+      },
+      {
+        "hex": "#4f8fc0",
+        "use": "noon"
+      },
+      {
+        "hex": "#b9dbe6",
+        "use": "far ridges at noon"
+      },
+      {
+        "hex": "#ff9a6a",
+        "use": "dusk"
+      },
+      {
+        "hex": "#27365e",
+        "use": "night ridge"
+      },
+      {
+        "hex": "#e0533b",
+        "use": "rocket"
+      }
+    ],
+    "type": "Segoe UI 42 px with wide tracking; tiny labels with a hairline.",
+    "light": "One sun that crosses the sky. Far ridges take the sky colour, near ones stay dark.",
+    "material": "Nine ridge layers with noise edges and a soft fog band at each foot, fine film grain.",
+    "camera": "Glides right; far ridges move at 0.2, near ones at 1. The rocket stays on a thirds line.",
+    "transition": "Slow cross-fade, 0.7 s, so it feels like one move.",
+    "sound": "Lo-fi bed at 72 bpm, wind, a late soft boom.",
+    "hero": 14.6,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Dawn, rocket on a summit, sun low at the right",
+        "action": "Label a rocket draws its line",
+        "camera": "Glide right"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Morning, one high peak",
+        "action": "Amber fog (fuel) and blue fog (oxygen) flood it up to a hairline at 90%; only the tip stays free",
+        "camera": "Glide, horizon rises"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Noon",
+        "action": "White vapour spills down the slope, gas down, rocket up",
+        "camera": "Glide, no shake"
+      },
+      {
+        "beat": "turn",
+        "shot": "Dusk",
+        "action": "The trail bends over the ridges, up at the bottom, sideways at the top",
+        "camera": "Glide faster"
+      },
+      {
+        "beat": "staging",
+        "shot": "Moonlit clouds",
+        "action": "A spark, empty sinks and lighter moves on",
+        "camera": "Glide"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Night, the ridges have closed to a ring of mountains round a blue Earth",
+        "action": "The capsule passes above the mountains, the sun rises behind the limb",
+        "camera": "Pulls back until the planet is whole"
+      }
+    ]
+  }
+}

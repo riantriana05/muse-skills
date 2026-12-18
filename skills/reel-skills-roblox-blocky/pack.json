@@ -1,0 +1,119 @@
+{
+  "id": "roblox-blocky",
+  "family": "game-and-retro",
+  "title": "Roblox-style 3D",
+  "tagline": "Soft rounded blocky avatars with dot faces on smooth plastic parts, neon trim, one strong light and bloom.",
+  "best": "Story shorts and \"this happened in game\" skits told with captions.",
+  "avoid": "Realistic subjects, long dialogue.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js (rounded boxes)",
+    "canvas bloom pass",
+    "HyperFrames for word captions"
+  ],
+  "cost": "free, local",
+  "motion": "Hard cuts between 3 to 5 fixed shots, each with a slow push or a drift. Avatars move in stiff, readable poses: a knock is three beats, a shock is brows up and arms out. Captions appear word by word.",
+  "rules": [
+    "Torso, head, arms and legs are rounded boxes with a small bevel. Faces are two dots and a line or a shock mouth, drawn on the head.",
+    "Plastic is smooth and slightly shiny. One warm key light, cool fill, and neon strips (red, cyan, magenta) for accents.",
+    "Fake bloom: a blurred, brightened copy of the frame composited with screen blend at 40 to 55%.",
+    "Captions are big, yellow, outlined in black, one word at a time.",
+    "Build your own avatars and set. Do not use Roblox logos, avatars or assets."
+  ],
+  "pitfalls": [
+    "Bloom and exposure blow out fast. Lower the exposure before you raise the bloom.",
+    "Nothing may hide the thing the story is about (a door behind a hill, a screen behind a frame). Check each shot in a still.",
+    "There is no voice here; timing the captions to a fixed script is what keeps it readable."
+  ],
+  "sources": [
+    "A Roblox story reel supplied by the author (look reference only, not included here)",
+    "laSenu/roblox-in-this-town (link only: it drives Roblox Studio, which this style does not need)"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "studies": [
+    "roblox-bunker"
+  ],
+  "direction": {
+    "concept": "Two block friends launch a rocket and end up riding it. Comedy first, physics in the props.",
+    "palette": [
+      {
+        "hex": "#5d6bff",
+        "use": "sky and buildings"
+      },
+      {
+        "hex": "#ff6fb0",
+        "use": "neon pink"
+      },
+      {
+        "hex": "#27d8ff",
+        "use": "neon cyan"
+      },
+      {
+        "hex": "#ff3347",
+        "use": "rocket red"
+      },
+      {
+        "hex": "#ff9a1f",
+        "use": "orange shirt and fuel"
+      },
+      {
+        "hex": "#f3f4f8",
+        "use": "plastic"
+      },
+      {
+        "hex": "#ffd21f",
+        "use": "captions"
+      }
+    ],
+    "type": "One word at a time, Arial Black 92 px in yellow or white with a thick black outline.",
+    "light": "Strong warm key, blue-violet fill, neon strips as rim lights. Bright areas bloom with a screen blend at about 45%.",
+    "material": "Smooth plastic with rounded edges and a soft highlight. Faces are stickers: two dots and one mouth shape.",
+    "camera": "One fixed angle per beat with a 1 unit push, 38 degree lens at avatar height.",
+    "transition": "Cut on the beat.",
+    "sound": "Pulse bed at 126 bpm, boings, pops, one boom.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Both avatars from behind at the pad, tower left, pink and blue blocks behind",
+        "action": "They look up, one scratches its head: ORBIT?",
+        "camera": "Slow push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "The orange one leans on the open rocket",
+        "action": "It cheers as the tanks fill, neon sign 90%",
+        "camera": "Push toward the tanks"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Wide low angle",
+        "action": "Smoke knocks one over, the other stares into the lens with huge eyes",
+        "camera": "Shake, then tilt up"
+      },
+      {
+        "beat": "turn",
+        "shot": "Both sit on the flying rocket",
+        "action": "Arms up, hair flattened, sign SIDEWAYS",
+        "camera": "Camera flies alongside"
+      },
+      {
+        "beat": "staging",
+        "shot": "Space",
+        "action": "The purple one is still on the dropped stage and waves: BYE!",
+        "camera": "Slow pull back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Glossy Earth, cyan ring",
+        "action": "The orange one sits on the upper stage and looks down, speed sign above",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

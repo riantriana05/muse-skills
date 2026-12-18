@@ -1,0 +1,110 @@
+{
+  "id": "glossy-space",
+  "family": "3d-and-cinematic",
+  "title": "Glossy space",
+  "tagline": "Chrome and pearl planets, a glass ring and a glossy toy-like subject on a deep gradient.",
+  "best": "Space, futures, premium tech.",
+  "avoid": "Realistic astronomy.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js (MeshPhysicalMaterial + env map)",
+    "Blender"
+  ],
+  "cost": "free, local, GPU helps",
+  "motion": "Everything floats; the camera drifts. Highlights slide across the glass.",
+  "rules": [
+    "Clearcoat on everything.",
+    "A coloured environment map for the reflections.",
+    "Tiny star points."
+  ],
+  "pitfalls": [
+    "Transmission is expensive, so keep the ring thin."
+  ],
+  "sources": [
+    "its-applied-ai: glossy space"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A toy shop window in zero gravity. Everything looks like it would taste of something.",
+    "palette": [
+      {
+        "hex": "#5a2fd0",
+        "use": "sky"
+      },
+      {
+        "hex": "#ff6fae",
+        "use": "pink planet, nose"
+      },
+      {
+        "hex": "#7a5cff",
+        "use": "violet"
+      },
+      {
+        "hex": "#38d6f5",
+        "use": "oxygen gumballs"
+      },
+      {
+        "hex": "#ffc93c",
+        "use": "fuel gumballs"
+      },
+      {
+        "hex": "#fff3f8",
+        "use": "pearl hull"
+      },
+      {
+        "hex": "#7be87b",
+        "use": "land"
+      }
+    ],
+    "type": "Segoe UI Black with a soft coloured outline, 50 px captions.",
+    "light": "Pink and cyan environment map with two round softboxes, so every ball shows two window highlights.",
+    "material": "Physical material with clearcoat 1, roughness 0.12, pearl sheen on the hull; ring and bubbles are thin glass.",
+    "camera": "36 degree lens, everything drifts by 0.2 units, slow pushes.",
+    "transition": "Iris, 0.5 s.",
+    "sound": "Pulse bed at 104 bpm, sparkles and bubble pops.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Pink planet curve, lollipop trees, ringed planet behind",
+        "action": "Balls bob, the rocket gleams",
+        "camera": "Slow push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "The hull window is open",
+        "action": "Gumballs pour in, blue and white above, gold and pink below, up to 90%",
+        "camera": "Push to 18 units"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Pad seen from the planet surface",
+        "action": "Bubbles swell out of the engine and drift off",
+        "camera": "Rises with the rocket"
+      },
+      {
+        "beat": "turn",
+        "shot": "Violet space, pink planet sinks",
+        "action": "A string of pearls marks the path",
+        "camera": "Follows"
+      },
+      {
+        "beat": "staging",
+        "shot": "Planets at the edges",
+        "action": "The stage tumbles like a toy, highlights run over it",
+        "camera": "Slow pull back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Glossy Earth, wide glass ring",
+        "action": "The upper stage slides along the ring",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

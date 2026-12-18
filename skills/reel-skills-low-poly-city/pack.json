@@ -1,0 +1,116 @@
+{
+  "id": "low-poly-city",
+  "family": "game-and-retro",
+  "title": "Low-poly city",
+  "tagline": "Faceted towers in a few flat colours, thick fog, sunset, the subject above the skyline.",
+  "best": "Cities, travel, scale, transitions.",
+  "avoid": "Fine detail.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js",
+    "Blender"
+  ],
+  "cost": "free, local",
+  "motion": "Slow forward dolly through the towers; the hero element rises from behind them.",
+  "rules": [
+    "Flat shading only.",
+    "Fog colour equals the sky horizon colour.",
+    "5-colour palette for buildings.",
+    "Warm key light, cool shadows."
+  ],
+  "pitfalls": [
+    "Fog is what sells the depth, do not skip it.",
+    "Randomise with a seed."
+  ],
+  "sources": [
+    "its-applied-ai: low-poly city"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The city is the dashboard. Its windows count the fuel, its streets point at the sky.",
+    "palette": [
+      {
+        "hex": "#f39c86",
+        "use": "horizon and fog"
+      },
+      {
+        "hex": "#9b5d7f",
+        "use": "mid towers"
+      },
+      {
+        "hex": "#5b4477",
+        "use": "ground"
+      },
+      {
+        "hex": "#3b2f5c",
+        "use": "dark faces"
+      },
+      {
+        "hex": "#fff1dc",
+        "use": "hull"
+      },
+      {
+        "hex": "#f2594b",
+        "use": "red"
+      },
+      {
+        "hex": "#58c4d6",
+        "use": "oxygen windows"
+      },
+      {
+        "hex": "#ffab3d",
+        "use": "fuel windows"
+      }
+    ],
+    "type": "Trebuchet MS bold, 50 px captions, labels painted on the towers.",
+    "light": "Low sun behind the skyline, violet sky fill, one warm bounce from the street. Flat normals, one tone per face.",
+    "material": "Untextured facets in five building colours. Fog takes exactly the horizon colour.",
+    "camera": "Eye level on the avenue, 40 degree lens; later above the cloud deck. A 2 % push runs under every beat.",
+    "transition": "Hard cut on the beat; the colour of the sky carries over from scene to scene.",
+    "sound": "Synth bed at 92 bpm, a chime per group of floors.",
+    "hero": 10.4,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Avenue with a dashed centre line running to the rocket, sun behind a tower",
+        "action": "Trees pass left and right",
+        "camera": "Slow dolly forward"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Closer, two gauge towers right of the open rocket",
+        "action": "Floors light up in cyan and orange until nine of ten are lit",
+        "camera": "Push in and slightly right"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Same street from lower down",
+        "action": "Faceted smoke fills the avenue, every window of the city turns on",
+        "camera": "Tilts up"
+      },
+      {
+        "beat": "turn",
+        "shot": "High above the city, facets of cloud",
+        "action": "Beads of vapour show the bend, the sun sinks at the horizon",
+        "camera": "Follows the rocket"
+      },
+      {
+        "beat": "staging",
+        "shot": "Above a violet cloud deck",
+        "action": "The dropped stage turns slowly and falls toward the clouds",
+        "camera": "Slow pull back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Faceted Earth, city lights on its night side, thin orange ring",
+        "action": "The upper stage crosses the bright edge",
+        "camera": "Slow 2 % push"
+      }
+    ]
+  }
+}

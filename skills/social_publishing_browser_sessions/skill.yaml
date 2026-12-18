@@ -1,0 +1,30 @@
+name: social_publishing_browser_sessions
+title: Social Publishing Browser Sessions
+description: Publish through a signed in browser session without losing the slot to an expired login by checking every destination session before scheduling and reporting each destination state when the user asks.
+category: Media
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:42cc2702-3ac3-8a10-a104-0d05243a09ab
+  - message:b26e99f7-adc1-8e71-9d23-1b608e319cf6
+  - message:167c753a-4b15-857b-ba69-894645bbca33
+  - message:27d4afc0-4408-8ac1-b309-fa63e14dc0c3
+  - message:d2fb0a20-311d-876e-aeef-198d0567bf42
+  - message:6e837c38-360f-889e-bf46-cdc96943fc36
+  - message:1551311d-c88c-8a5c-b883-f8ad1f0826c3
+  - message:9bc5be93-d50a-8f31-8636-da9605b4596e
+  - message:b4a19ebe-f1e7-88ef-86a6-61e533dc20ed
+  - message:3f28229b-7bac-8710-89e1-22c7b4c37c07
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 10 browser published or scheduled video posts, every destination session is verified before the slot, zero posts are promised live at the slot time when uploading only starts then, zero status answers say only that posting is in progress without per destination state and blocker, and zero verification requests repeat browser directions after the user says they cannot find the browser, versus 4 sign in or reverification episodes, a 4 message browser location confusion, 1 false login alarm and 2 status chases on 2026-12-17.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-17 one video after another was posted through the browser to TikTok, YouTube and Facebook. A scheduled 04:11 WIB TikTok post was still running when the user asked whether it had uploaded (message:42cc2702-3ac3-8a10-a104-0d05243a09ab) and went live at 04:41, showing the slot was a start time. YouTube needed sign in or reverification for the Dhuha upload (message:b26e99f7-adc1-8e71-9d23-1b608e319cf6), again for the SPBU chronology after which the user said to save the login (message:167c753a-4b15-857b-ba69-894645bbca33) and Muse promised the next upload would need no login, then again for Pak Joko saung where takeover directions produced four confusion messages asking where the browser was, which browser, for a link, and saying it was not in the app (message:27d4afc0-4408-8ac1-b309-fa63e14dc0c3, message:d2fb0a20-311d-876e-aeef-198d0567bf42, message:6e837c38-360f-889e-bf46-cdc96943fc36, message:1551311d-c88c-8a5c-b883-f8ad1f0826c3) before phone approval cleared it. That night the Malam Jumat Kliwon YouTube upload was reported blocked on login and the user asked where to log in (message:9bc5be93-d50a-8f31-8636-da9605b4596e), then the session turned out to still be active. The 02:00 tahajud post drew a status chase and a hurry message (message:b4a19ebe-f1e7-88ef-86a6-61e533dc20ed, message:3f28229b-7bac-8710-89e1-22c7b4c37c07) answered only with in progress wording. The shipped social_publishing skill covers approval, per destination tracking and live links, but says nothing about browser session expiry, pre slot session checks, takeover directions for a user in a messaging app, or start time versus live time, so this amendment adds only that correction.'
+  review_after: 2027-01-16T19:29:00.000000+00:00
+  reviewed_at: 2026-12-17T19:29:00.000000+00:00

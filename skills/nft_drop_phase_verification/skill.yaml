@@ -1,0 +1,37 @@
+name: nft_drop_phase_verification
+title: NFT Drop Phase, Feasibility and Executability Verification
+description: Find the official NFT mint page and verify its chain contract, phase schedule, mint feasibility and executability from official sources before minting, monitoring or mining so times, eligibility, cost, signing path and expected completion are correct.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:8c90b87c-fc0e-80d3-aa56-345cd0c891c1
+  - message:f69b9535-7f36-84fe-afb4-79069ef2ca99
+  - message:a5c84445-b94b-8f2c-8995-c346bfcc3521
+  - message:55b087cc-2489-8ed8-b78d-dad1fd1d43fc
+  - message:0f012c33-4625-8a4c-99c2-fbaa33874a44
+  - message:24562989-ff86-88eb-b9f3-0112d41829f5
+  - message:a54b2580-3cbf-843a-a07b-ddb70f2eec8c
+  - message:6945c968-f0cb-828f-b87b-c99edcb11de5
+  - message:391fbe42-e8fc-8ee7-93cd-d41e303af32a
+  - message:7983d295-b49d-405e-b2b5-77063251bd4a
+  - message:30f77b36-326d-7cb2-12bb-5f7f65c68fbe
+  - message:58308bbb-52d1-8ffa-92af-10bb6fff3524
+  - message:2372e755-536d-89fc-8f30-e40ad0108e15
+  - message:80d5495a-9ac0-86d4-b61a-a969784b7618
+  - message:9f4b01e0-7869-871b-9451-1e9c19471f90
+  - message:5c3a5719-606b-431f-adf9-b791ecfc3441
+  - message:02803085-e8a7-8b92-91c6-48083b0895e6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 5 NFT mint, monitoring or mining evaluations, every evaluation reports before work starts the all in cost against the user price line and wallet balance, the current gas or difficulty threshold with expected completion time, the supply or epoch depletion estimate, whether waiting or below threshold work can plausibly become valid in time, and an explicit abort condition. Zero evaluations start or restart monitoring or mining that the user then stops after a late feasibility disclosure, versus the chatevm supply race and the PQuantum below threshold mining episodes on 2026-12-13 to 2026-12-14. In the same evaluations, zero mint pages are reached through a domain guessed from the project name, and every announcement without a link is worked through replies, author profile, marketplace collection and explorer search before the link is reported missing. In the same evaluations, executability is proven or its exact blocker disclosed in the first report, mint inputs and wallet choice are asked while checks run, and zero mints are described as processing before a parameter fetch and simulation succeed, versus the 2026-12-15 fast mint where a wallet connect gated backend parameter was disclosed only after supply fell from about 4,300 to about 1,180 remaining and the user stopped the work twice.
+    window_days: 30
+  needs_review: false
+  rationale: 'Two distinct NFT episodes in this window failed on late feasibility math rather than chain or phase identification. For chatevm the user asked for a mint with gas under $1 (message:8c90b87c-fc0e-80d3-aa56-345cd0c891c1) and asked to monitor for a quiet period (message:f69b9535-7f36-84fe-afb4-79069ef2ca99), held the price line with Tetap tunggu (message:a5c84445-b94b-8f2c-8995-c346bfcc3521), and supply sold out before gas reached the threshold, after which the user said to stop monitoring (message:55b087cc-2489-8ed8-b78d-dad1fd1d43fc). The supply depletion rate against the gas threshold was only framed after supply had already raced from 1,883 to 7,939 of 10,000. For PQuantum the user required cost reporting before any mint (message:0f012c33-4625-8a4c-99c2-fbaa33874a44), later ordered focused work until minting was possible (message:24562989-ff86-88eb-b9f3-0112d41829f5), and mining restarted below the required difficulty while requiredBits rose to 88. Only when the user asked
+    whether 88 bits was possible (message:a54b2580-3cbf-843a-a07b-ddb70f2eec8c) was the deciding math stated, about 32 days at the measured machine rate, and the user immediately skipped (message:6945c968-f0cb-828f-b87b-c99edcb11de5). The current nft_drop_phase_verification skill covers chain, contract, phase, eligibility, balance and price, and skill_search returns it as the only relevant NFT skill, but it never requires expected completion time, supply or epoch depletion, viability of a waiting or below threshold strategy, or a pre-agreed abort condition. This update merges only that feasibility preflight into the managed skill and preserves its existing chain and phase method and learning history. Cron runs in the window all succeeded, the subagent and tool failures show no shared mechanism tied to a managed document, and the deterministic handoff suppression candidates concern objective cadence rather than a reusable skill. Update 2026-12-14 evening: for a cglyph announcement post with
+    no link, Muse guessed a domain from the project name, the browser found no DNS for it, and Muse reported the link missing; the user then supplied the real mint page on a generated hosting subdomain himself about ninety seconds later, by which time supply had raced from 2,771 to 9,277 of 10,000. The skill required starting from the official link but gave no route when the announcement has none and never forbade guessing a domain, so this update adds only that find-the-page method. The eight exec failures in the window carry no detail tying them to a managed document, and the video prompt translation correction is already held in alignment and memory rather than a reusable skill. Update 2026-12-15: in a fast draining free mint the cost check ran first, mint inputs were asked only after it, a direct mint was promised, and only then did it emerge that per item backend parameters were blocked from this machine and unlocked only after the user connected a wallet on the site, with no supported signing path here. Supply fell from about 4,300 to about 1,180 remaining while status messages said processing, the user pressed for speed repeatedly, and stopped the work twice with no mint sent. The skill covered cost, supply and feasibility but never required proving parameter fetch and signing path in parallel, asking inputs during checks, or disclosing a wallet connect gate in the first report, so this update adds only that executability method. The same window repeated safety checkpoints during a third party skill install and several character animation corrections are already held in alignment and memory and in the installed style packs, and the many exec failures carry no detail tying them to a managed document.'
+  review_after: 2027-01-14T16:47:00.000000+00:00
+  reviewed_at: 2026-12-15T16:47:00.000000+00:00
+  run_id: sirun_dca5557ae357422c847b2b8e837774ed

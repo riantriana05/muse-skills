@@ -1,0 +1,99 @@
+{
+  "id": "glitch-cut",
+  "family": "ui-type-abstract",
+  "title": "Glitch cut",
+  "tagline": "RGB channel split, horizontal slice displacement and block corruption on a hard cut.",
+  "best": "Transitions and shock moments, used briefly.",
+  "avoid": "Anything sustained longer than about 12 frames.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas post-process"
+  ],
+  "cost": "free, local",
+  "motion": "Run for 6 to 12 frames at a cut, with random slices re-seeded per frame.",
+  "rules": [
+    "10 px channel offset.",
+    "Slices under 90 px offset.",
+    "A few coloured bars."
+  ],
+  "pitfalls": [
+    "A glitch on every frame is noise. Keep the picture clean between cuts, then the tear has weight.",
+    "Unseeded random slices make each render different. Seed them with the frame number.",
+    "Full-screen flashing at high contrast can trigger seizures. Keep bursts under 0.3 s and away from a steady rhythm."
+  ],
+  "sources": [
+    "its-applied-ai: glitch"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "Broadcast interruption. The message is so loud that the signal breaks each time it changes.",
+    "palette": [
+      {
+        "hex": "#0b0b0c",
+        "use": "black"
+      },
+      {
+        "hex": "#f4f2ec",
+        "use": "white"
+      },
+      {
+        "hex": "#e4ff1a",
+        "use": "acid yellow"
+      },
+      {
+        "hex": "#ff2a2a",
+        "use": "red"
+      }
+    ],
+    "type": "Arial Black stretched to the frame width, up to 1.8 times as tall as wide.",
+    "light": "None, flat fields.",
+    "material": "Hard vector shapes without texture; corruption uses copies of the frame itself.",
+    "camera": "A slow 2 % push inside each beat. Every bigger change of scale happens on a cut.",
+    "transition": "Nine frames: red and blue shift 10 px, 7 to 16 slices shift by up to 90 px, 24 px blocks are copied, up to four colour bars.",
+    "sound": "Pulse bed at 128 bpm, noise burst and square blip on every cut.",
+    "hero": 10.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Yellow field, black silhouette; cut to a gigantic nose with a ? in the window",
+        "action": "ORBIT fills the width",
+        "camera": "Two fixed sizes"
+      },
+      {
+        "beat": "tanks",
+        "shot": "White field, black tanks filling; cut to a red field that covers 90% of the frame",
+        "action": "90%, FUEL + OXYGEN below, ROCKET in the black rest",
+        "camera": "Two fixed sizes"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Engine from very close, three wedges of flame; cut to yellow with the small rocket",
+        "action": "DOWN inside the flame, then UP at the left",
+        "camera": "Tear at ignition"
+      },
+      {
+        "beat": "turn",
+        "shot": "White field with a red arc; cut to a red field",
+        "action": "The silhouette turns, then SIDEWAYS over speed bars",
+        "camera": "Two fixed sizes"
+      },
+      {
+        "beat": "staging",
+        "shot": "Yellow; tear; field split diagonally; cut to black",
+        "action": "EMPTY on the dead half, LIGHTER under the climbing half",
+        "camera": "Tear at separation"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Red field with a huge black Earth; cut to a yellow ring diagram",
+        "action": "The counter runs, then 7.8 KM/S stands still",
+        "camera": "Two fixed sizes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "cut-paper",
+  "family": "paper-and-print",
+  "title": "Cut paper",
+  "tagline": "Every shape is a sheet of paper with a hard drop shadow, torn edges and visible grain.",
+  "best": "Warm, human explainers. Fast and cheap to build.",
+  "avoid": "Crisp technical diagrams.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas or SVG with a drop-shadow filter"
+  ],
+  "cost": "free, local",
+  "motion": "Pieces slide in from off-screen on a straight path, overshoot slightly, and settle. Hold every shape for at least 6 frames; no smooth morphing.",
+  "rules": [
+    "Layered paper: each layer has its own shadow offset (about 5 px, 8 px).",
+    "Torn or scissor-cut edges, never perfect circles.",
+    "Muted palette, one saturated accent.",
+    "Subtle fibre grain across the whole frame."
+  ],
+  "pitfalls": [
+    "If shadows are soft and symmetric it reads as flat design, not paper.",
+    "Do not tween rotations smoothly. Paper is posed."
+  ],
+  "sources": [
+    "papercut-explainer (MIT)",
+    "vox-director (MIT)",
+    "its-applied-ai.com/r/styles #2 \"Paper-Cut\" (lemo-opuscar, https://github.com/lemomo-ai/lemo-opuscar)"
+  ],
+  "sourceEntry": 2,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A children's paper theatre. Every idea is a thing scissors can do: stack strips, pull a sheet away, stitch a path, snip a rocket in two.",
+    "palette": [
+      {
+        "hex": "#f3dfbf",
+        "use": "sand sky"
+      },
+      {
+        "hex": "#e9a36b",
+        "use": "near dunes"
+      },
+      {
+        "hex": "#7c3b3f",
+        "use": "ground sheet"
+      },
+      {
+        "hex": "#3e8e8c",
+        "use": "workshop teal"
+      },
+      {
+        "hex": "#d8432f",
+        "use": "nose, fins, key words"
+      },
+      {
+        "hex": "#f2b33d",
+        "use": "sun and fuel"
+      },
+      {
+        "hex": "#6fb7c9",
+        "use": "oxygen"
+      },
+      {
+        "hex": "#23304d",
+        "use": "night"
+      }
+    ],
+    "type": "Georgia bold 47 px on a cream strip with a hard shadow. Numbers are cut in the same serif, up to 100 px.",
+    "light": "One lamp from the top left. Each layer drops a shadow 5 to 12 px down and right; higher layers have softer, longer shadows.",
+    "material": "Matte card with visible fibre grain. Edges are polygons with 2 to 4 px of irregularity, never perfect circles.",
+    "camera": "Straight down on the table, no perspective. Depth comes only from shadows.",
+    "transition": "The page tears from left to right and the next sheet is already lying under it, 0.6 s.",
+    "sound": "Lo-fi bed at 88 bpm, paper snaps as pieces land, whoosh under the tear.",
+    "hero": 18.8,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Sand sky, yellow paper sun top right, three dune layers, rocket standing slightly left of centre",
+        "action": "Dunes slide up one after another, then the rocket is pushed up from below and settles",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Teal table, rocket enlarged with its front sheet pulled off, a column of ten strips on the right",
+        "action": "Nine strips drop on the pile in fuel yellow and oxygen blue, the tenth stays white, 90% is cut above them",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "The dune set again with a red arrow left and a teal arrow right",
+        "action": "White cloud sheets push out from under the engine, the red arrow points down first, the teal one answers",
+        "camera": "Locked, rocket climbs 70 px"
+      },
+      {
+        "beat": "turn",
+        "shot": "Four torn mountain layers fading from blue to sand, stars pinned at the top",
+        "action": "A white stitched line follows the rocket from the cloud deck while it leans to 76 degrees",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Navy sheet with punched dots, rocket on a diagonal",
+        "action": "A red label reads snip!, the lower half falls away turning, a paper flame opens on the upper half",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Two ragged navy discs, blue Earth with green continents glued on, speed on top",
+        "action": "The small upper stage slides along a dashed stitch around the Earth",
+        "camera": "Locked, last second holds"
+      }
+    ]
+  }
+}

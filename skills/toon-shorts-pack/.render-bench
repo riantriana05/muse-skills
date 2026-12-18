@@ -1,0 +1,3 @@
+gl=swangle
+draft_720x1280_s_per_frame~5.2 (25 frames in 129s incl. bundling+browser start, CPU render, concurrency 1)
+note=VM tanpa GPU; render penuh 40 detik (1200 frame) kira-kira 1,5-2 jam di concurrency 1. Pakai --concurrency lebih tinggi / scale 0.5 untuk draft.

@@ -1,0 +1,115 @@
+{
+  "id": "dot-matrix-art",
+  "family": "pixel-dot-ascii",
+  "title": "Dot-matrix art",
+  "tagline": "A painting drawn into a grid of round LED dots on black, brightness mapped to dot size.",
+  "best": "Art-forward explainers, LED-board nostalgia.",
+  "avoid": "Small text.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "bitmap type (kit/pixel-font.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Canvas or Python image library",
+    "one draw function per frame"
+  ],
+  "cost": "free, local",
+  "motion": "The picture is a function of time. Redraw the whole grid each frame at 30 fps.",
+  "rules": [
+    "Black background.",
+    "Dot size encodes brightness, colour encodes hue.",
+    "120 × 213 dots for 9:16."
+  ],
+  "pitfalls": [
+    "Pick a dot pitch that survives phone compression (6 px or more).",
+    "The method is inferred."
+  ],
+  "sources": [
+    "Reference reel from the author (inferred method)"
+  ],
+  "authorTested": false,
+  "inferred": true,
+  "direction": {
+    "concept": "A painter was given a stadium screen. The sky feels everything the rocket does.",
+    "palette": [
+      {
+        "hex": "#0c1f5c",
+        "use": "night blue"
+      },
+      {
+        "hex": "#2f6fd0",
+        "use": "stroke blue"
+      },
+      {
+        "hex": "#f2c14e",
+        "use": "star yellow"
+      },
+      {
+        "hex": "#8a2f6f",
+        "use": "plum"
+      },
+      {
+        "hex": "#c8402f",
+        "use": "fire red"
+      },
+      {
+        "hex": "#3fa8d8",
+        "use": "day"
+      },
+      {
+        "hex": "#ff9ad0",
+        "use": "pink"
+      },
+      {
+        "hex": "#fff6dc",
+        "use": "hull"
+      }
+    ],
+    "type": "Bitmap letters on the dot grid, at least 6 dots tall, on a dark plate.",
+    "light": "Dot size is brightness: 1 px for shadow, 3.3 px for full light.",
+    "material": "120 x 213 round lamps at a 6 px pitch on black. The sky is noise stretched along the flow and twisted by two or three whirls.",
+    "camera": "Locked wall.",
+    "transition": "Blocks of lamps switch over, 0.4 s.",
+    "sound": "Lo-fi bed at 92 bpm, chimes, swishes for the wind.",
+    "hero": 2.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Blue night with a glowing moon and whirls, green field in short strokes",
+        "action": "The sky flows round the rocket",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Plum sky, large open rocket",
+        "action": "Tanks fill, 90%, OXYGEN and FUEL in their colours",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Red sky",
+        "action": "At ignition two whirls form left and right of the flame and pull the strokes down",
+        "camera": "Locked"
+      },
+      {
+        "beat": "turn",
+        "shot": "Cyan sky",
+        "action": "The whirl travels with the rocket and strokes of white and gold stay behind it",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Violet sky",
+        "action": "A burst of strokes at the joint, EMPTY sinks, LIGHTER rises",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Dark blue, one whirl that fills the frame",
+        "action": "The Earth sits in its eye, the capsule draws a ring of strokes",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

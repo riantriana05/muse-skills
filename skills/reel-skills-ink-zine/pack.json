@@ -1,0 +1,100 @@
+{
+  "id": "ink-zine",
+  "family": "paper-and-print",
+  "title": "Ink zine (riso)",
+  "tagline": "Three inks printed one after another on cream paper, slightly off register.",
+  "best": "Indie, editorial, culture and opinion pieces.",
+  "avoid": "Anything that needs precise colour.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas halftone, multiply blend"
+  ],
+  "cost": "free, local",
+  "motion": "Each ink layer is offset by a few pixels and jitters 1 to 2 px at 8 fps. Layers \"print\" in one after another.",
+  "rules": [
+    "Exactly three inks (yellow, pink, blue here) with multiply blending.",
+    "Halftone dots at different angles per ink.",
+    "Cream paper with grain.",
+    "Monospace caption."
+  ],
+  "pitfalls": [
+    "Registration error is the style. Keep it, but under 8 px.",
+    "Light text on halftone needs a solid backing."
+  ],
+  "sources": [
+    "cth9191/animate (MIT)",
+    "rough (MIT)"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A six-page fan zine run off at night on a three-colour copier. The story advances one printed page per beat, and the misprint is part of the charm.",
+    "palette": [
+      {
+        "hex": "#ffd400",
+        "use": "ink one"
+      },
+      {
+        "hex": "#ff3f8e",
+        "use": "ink two"
+      },
+      {
+        "hex": "#1f5fd8",
+        "use": "ink three"
+      },
+      {
+        "hex": "#f5efdf",
+        "use": "uncoated paper"
+      }
+    ],
+    "type": "Impact page titles in blue, 78 px, top left. Courier bold for captions and the page footer.",
+    "light": "None. Tone is made by dot size only: yellow at 15 degrees, pink at 45, blue at 75.",
+    "material": "Multiply blending, so blue over yellow prints dark green and pink over yellow prints orange. Dots are 6 to 9 px, each ink is shifted 3 to 5 px and jitters 1 px at 8 fps.",
+    "camera": "Locked page with a 40 px margin and registration crosses in the corners.",
+    "transition": "Hard page change. The new page prints yellow first, pink after 0.15 s, blue after 0.3 s.",
+    "sound": "Lo-fi bed at 98 bpm, one mechanical snap per ink pass.",
+    "hero": 10.5,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Title HOW?, truss tower left, rocket over a huge yellow sun disc, pink question mark right",
+        "action": "The three inks arrive one after another and the rocket becomes complete",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Title FULL TANKS, open rocket left, 90% in pink, ten dotted squares in two rows",
+        "action": "Squares print in pairs, the tank halftone grows denser as it fills",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Title KA-BOOM, yellow rays from the nozzle, smoke rings in all three inks",
+        "action": "DOWN stamps left in pink, UP stamps right in blue and climbs with the rocket",
+        "camera": "Locked with a 3 px misprint shake"
+      },
+      {
+        "beat": "turn",
+        "shot": "Title LEAN IN, curved horizon of three overlapping dot fields",
+        "action": "Rocket arcs over on a dotted pink path, a pink arrow lengthens to the right",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Title DROP IT on a full blue dot field",
+        "action": "The lower half slides away in blue, the upper half keeps all three inks and its flame",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Title IN ORBIT with the speed beside it, yellow Earth knocked out of the blue field",
+        "action": "The rocket travels on a dotted pink ring, the speed counts to 7.8",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

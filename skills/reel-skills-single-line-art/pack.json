@@ -1,0 +1,94 @@
+{
+  "id": "single-line-art",
+  "family": "paper-and-print",
+  "title": "Single line art",
+  "tagline": "The whole picture is one hairline that never lifts; the dot at its end is the pen.",
+  "best": "Minimal, elegant, abstract concepts and transitions.",
+  "avoid": "Busy information.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "SVG path with stroke-dashoffset"
+  ],
+  "cost": "free, local",
+  "motion": "The line draws at constant speed along one path. When it finishes a shape it keeps going into the next one. A glowing dot rides the head.",
+  "rules": [
+    "Black, one off-white line at 2 to 3 px.",
+    "One continuous path.",
+    "Caption in a light weight, wide tracking."
+  ],
+  "pitfalls": [
+    "If the path has to jump, you lose the style. Plan the route.",
+    "Do not fill any shape."
+  ],
+  "sources": [
+    "mg-styles-15 line art"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "One breath, one line. The pen never lifts for 24 seconds, so ground, rocket, smoke, flight and planet are the same thread.",
+    "palette": [
+      {
+        "hex": "#0b0b0c",
+        "use": "page"
+      },
+      {
+        "hex": "#f4f1ea",
+        "use": "line"
+      },
+      {
+        "hex": "#ffcf7a",
+        "use": "pen glow and key words"
+      }
+    ],
+    "type": "Segoe UI Light with wide tracking, 42 px. Numbers 60 px in the pen colour.",
+    "light": "The only light is the gold glow at the tip of the pen.",
+    "material": "2.4 px line with round joins. No fills, no second line weight.",
+    "camera": "Locked; the scenes slide left so the exit point meets the entry point.",
+    "transition": "The frame pushes left by one page, 0.5 s, and the line continues across the seam.",
+    "sound": "Soft lo-fi bed at 70 bpm, one chime when a shape closes.",
+    "hero": 14.6,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Line runs in along the ground, climbs a zigzag tower at the left, comes back down and starts the rocket",
+        "action": "The pen draws the hull clockwise and leaves along the ground",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Same line, rocket larger with two boxes inside the body",
+        "action": "The line dives into the hull, draws both tanks and their liquid levels without lifting",
+        "camera": "Locked, 90% fades in at the right"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Rocket over a chain of loops",
+        "action": "The loops of smoke are drawn left and right of the engine while the body lifts 60 px, small arrows mark both directions",
+        "camera": "Locked"
+      },
+      {
+        "beat": "turn",
+        "shot": "Ground at the left edge, long curve to the upper right",
+        "action": "The curve itself becomes the rocket at its end",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "A slope entering left, rocket in two parts",
+        "action": "Between the parts the line frays into a zigzag, then pulls straight and leaves to the upper right",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Line enters as the orbit, spirals in to draw the Earth and its continents",
+        "action": "The capsule sits on the ring and moves with it",
+        "camera": "Locked, holds complete"
+      }
+    ]
+  }
+}

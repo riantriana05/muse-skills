@@ -1,0 +1,106 @@
+{
+  "id": "timeline-rail",
+  "family": "data-and-charts",
+  "title": "Timeline rail",
+  "tagline": "A vertical rail where the current event glows and the others dim.",
+  "best": "Step-by-step sequences: countdowns, histories, checklists.",
+  "avoid": "Events with no clear order.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames (HTML + GSAP)"
+  ],
+  "cost": "free, local",
+  "motion": "The rail scrolls up one step per beat. The current dot pulses once on arrival. Past steps dim to 40%.",
+  "rules": [
+    "Left rail, right-aligned time stamps in a monospace face.",
+    "Current step is bigger and brighter.",
+    "Maximum 6 visible steps."
+  ],
+  "pitfalls": [
+    "Keep step text under 5 words.",
+    "Do not scroll continuously. Step it."
+  ],
+  "sources": [
+    "Finn notes: timeline",
+    "HyperFrames timeline block"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The launch as a railway line with six stations and a mission clock.",
+    "palette": [
+      {
+        "hex": "#14110f",
+        "use": "page"
+      },
+      {
+        "hex": "#211c18",
+        "use": "cards"
+      },
+      {
+        "hex": "#f3e9dc",
+        "use": "ink"
+      },
+      {
+        "hex": "#ff9d3d",
+        "use": "current station"
+      },
+      {
+        "hex": "#8c7f70",
+        "use": "past and future"
+      },
+      {
+        "hex": "#7cc8ff",
+        "use": "oxygen and window"
+      }
+    ],
+    "type": "Consolas for clock times, Georgia for names, numbers and caption.",
+    "light": "A soft halo around the current dot, nothing else.",
+    "material": "Matte dark paper, 2 px card borders.",
+    "camera": "The rail scrolls up one stop per beat, 0.6 s ease. A 2 % push runs under every beat.",
+    "transition": "No cut: the scroll is the transition.",
+    "sound": "Lo-fi at 84 bpm, tick per key word, soft snap per stop.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Station T-0:10, card with rocket and tower",
+        "action": "Vapour drifts off the hull, five stations wait below",
+        "camera": "Scrolls in"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Station T-0:05, card cropped tight on the tanks",
+        "action": "Levels rise, a 92 px number counts to 90%",
+        "camera": "Scrolls one stop"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Station T+0:00, card with pad",
+        "action": "Smoke spreads along the card floor, orange arrow down, white arrow up",
+        "camera": "Scrolls one stop"
+      },
+      {
+        "beat": "turn",
+        "shot": "Station T+1:00, card with altitude rings",
+        "action": "Rocket leans over along a dotted arc",
+        "camera": "Scrolls one stop"
+      },
+      {
+        "beat": "staging",
+        "shot": "Station T+3:47, rocket on a diagonal",
+        "action": "Stages part, numerals 1 and 2 mark them",
+        "camera": "Scrolls one stop"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Station T+9:00, sepia Earth with orbit",
+        "action": "Counter lands on 7.8, the rail ends here",
+        "camera": "Holds"
+      }
+    ]
+  }
+}

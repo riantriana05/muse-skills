@@ -1,0 +1,105 @@
+{
+  "id": "liquid-motion",
+  "family": "ui-type-abstract",
+  "title": "Liquid motion",
+  "tagline": "Iridescent blobs and a ribbon with glossy reflections and slow gradients.",
+  "best": "Abstract openers, transitions, brand moments.",
+  "avoid": "Anything literal.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "one fragment shader that ray-marches a distance field (three.js as the WebGL host)",
+    "FFmpeg"
+  ],
+  "cost": "free, local, GPU helps",
+  "motion": "Blobs inflate and merge; the ribbon twists. Everything is slow and eased.",
+  "rules": [
+    "High metalness, low roughness, iridescence.",
+    "A colourful environment is the whole look: without it the shape is grey.",
+    "Dark background.",
+    "Blend all parts with a smooth minimum, so contact makes a neck and separation makes drops.",
+    "Volume is meaning: the body swells as it fills."
+  ],
+  "pitfalls": [
+    "A plain environment map makes it grey.",
+    "Keep the blob count low."
+  ],
+  "sources": [
+    "mg-styles-15 liquid"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "One liquid that keeps its volume in mind. Filling makes it fat, burning makes it thin, staging is a drop that lets go.",
+    "palette": [
+      {
+        "hex": "#090514",
+        "use": "background low"
+      },
+      {
+        "hex": "#1a0b33",
+        "use": "background high"
+      },
+      {
+        "hex": "#ff5aa0",
+        "use": "reflected pink"
+      },
+      {
+        "hex": "#26bfff",
+        "use": "reflected cyan"
+      },
+      {
+        "hex": "#ffa040",
+        "use": "reflected amber"
+      }
+    ],
+    "type": "Segoe UI Variable Light for words, bold 48 px captions with a soft shadow.",
+    "light": "An invented studio: pink left, cyan right, amber from below, one bent white strip. The surface shows nothing but this reflection.",
+    "material": "Mirror with a thin-film colour shift that depends on the viewing angle, and a bright rim.",
+    "camera": "Almost orthographic, fixed; the liquid moves.",
+    "transition": "Fade, 0.5 s.",
+    "sound": "Lo-fi bed at 84 bpm, wet pops and one boing for the pinch-off.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Puddle and twelve drops",
+        "action": "Drops circle inward, merge and grow upward into a rocket, orbit?",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Slim rocket",
+        "action": "Nine drops fly in from both sides, the body swells with each one, 90%",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Rocket over a puddle",
+        "action": "Drops run down and spread into a wide pool, the body rises out of it",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "turn",
+        "shot": "Blue field",
+        "action": "The rocket pulls a twisted ribbon behind it round the bend, sideways",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "staging",
+        "shot": "Violet field",
+        "action": "A neck forms, thins and snaps, small drops fly, the lower part sinks",
+        "camera": "Fixed"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Cyan field, large sphere with slow waves",
+        "action": "A drop-shaped rocket circles with a tail of drops",
+        "camera": "Fixed"
+      }
+    ]
+  },
+  "alternatives": [
+    "Blender metaballs with a glossy material",
+    "TouchDesigner or any tool that runs a fragment shader"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "process-3d-host",
+  "family": "3d-and-cinematic",
+  "title": "Glowing process + host",
+  "tagline": "A translucent sphere with a tiny model inside, a backlit stage; a host sits in a corner and captions highlight per word.",
+  "best": "How something is made: factories, materials, assembly.",
+  "avoid": "Abstract topics.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js or Blender",
+    "reel-skills-host-corner and reel-skills-word-highlight-caption skills"
+  ],
+  "cost": "free, local, GPU helps",
+  "motion": "The inner object assembles in 3 steps; the glass glints; captions light up word by word.",
+  "rules": [
+    "Dark stage, one blue key, one warm rim.",
+    "Glass with transmission and thickness.",
+    "Step label in light grey."
+  ],
+  "pitfalls": [
+    "Transmission is heavy. Render at half size and upscale if needed."
+  ],
+  "sources": [
+    "Author reference: glass marble process video (inferred method)"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A science show with one prop. The glass ball is the laboratory, the host is the size of the viewer.",
+    "palette": [
+      {
+        "hex": "#05070f",
+        "use": "stage"
+      },
+      {
+        "hex": "#3a57c8",
+        "use": "blue key"
+      },
+      {
+        "hex": "#ff7a4d",
+        "use": "warm rim"
+      },
+      {
+        "hex": "#eef2fb",
+        "use": "model"
+      },
+      {
+        "hex": "#8fb4ff",
+        "use": "orbit"
+      },
+      {
+        "hex": "#ffc06a",
+        "use": "labels"
+      }
+    ],
+    "type": "Segoe UI. STEP n OF 6 in grey capitals, step title in white, caption 50 px with the spoken word lit.",
+    "light": "Blue key from the left, warm rim from the right, black surroundings; the model has its own small light inside the ball.",
+    "material": "Clear glass with thickness and a coloured edge, satin plinth, soft plastic host.",
+    "camera": "The stage stays in one position with a 2 degree drift and a slow 2 % push, so steps can be compared.",
+    "transition": "Fade of the ball content only, 0.3 s; stage and host stay.",
+    "sound": "Pulse bed at 92 bpm, a chime per step.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Glass ball on a plinth, model rocket inside, host at the lower left",
+        "action": "The host looks at the ball and raises an arm",
+        "camera": "Drift"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Same stage",
+        "action": "Rocket front opens, levels climb, 90% stands left of it",
+        "camera": "Drift"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Same stage",
+        "action": "Smoke fills the bottom of the ball and stays inside the glass",
+        "camera": "Drift"
+      },
+      {
+        "beat": "turn",
+        "shot": "Same stage",
+        "action": "The model leans over in the ball, smoke trails behind it",
+        "camera": "Drift"
+      },
+      {
+        "beat": "staging",
+        "shot": "Same stage",
+        "action": "The empty stage drops to the floor of the ball, label empty",
+        "camera": "Drift"
+      },
+      {
+        "beat": "orbit",
+        "shot": "The ball now holds the Earth",
+        "action": "The upper stage circles outside the glass, the host follows it with its head",
+        "camera": "Drift"
+      }
+    ]
+  }
+}

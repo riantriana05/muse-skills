@@ -1,0 +1,105 @@
+{
+  "id": "versus",
+  "family": "data-and-charts",
+  "title": "Versus",
+  "tagline": "Two sides, two colours, one metric at a time.",
+  "best": "A against B comparisons with 3 metrics.",
+  "avoid": "Comparing more than two things.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames (HTML + GSAP)"
+  ],
+  "cost": "free, local",
+  "motion": "The split slides in. Metric bars fill alternately. The winner of each row flashes once.",
+  "rules": [
+    "Left and right are full-bleed colour fields.",
+    "Subjects face each other.",
+    "Three metrics maximum."
+  ],
+  "pitfalls": [
+    "Use fair, sourced numbers. A versus video is a claim.",
+    "Do not declare one overall winner unless the data does."
+  ],
+  "sources": [
+    "Finn notes: Versus Comparison"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A title fight. Every idea in the story is split into two corners of the ring.",
+    "palette": [
+      {
+        "hex": "#ff5a36",
+        "use": "left corner"
+      },
+      {
+        "hex": "#d93f1d",
+        "use": "left shade"
+      },
+      {
+        "hex": "#2451e6",
+        "use": "right corner"
+      },
+      {
+        "hex": "#1a3bb4",
+        "use": "right shade"
+      },
+      {
+        "hex": "#111111",
+        "use": "divider and caption plates"
+      },
+      {
+        "hex": "#ffd23f",
+        "use": "key words"
+      }
+    ],
+    "type": "Arial Black capitals, headings scaled to fit each half, caption on black plates per line.",
+    "light": "Flat colour on both halves and no shadow, so the two sides stay equal.",
+    "material": "Full-bleed flat colour fields cut by a 12 px black diagonal.",
+    "camera": "Fixed view with a slow 2 % push per beat. Halves slam in from both sides in 0.35 s.",
+    "transition": "Whip pan, 0.34 s.",
+    "sound": "Epic drums at 118 bpm, a go hit when the winner is clear.",
+    "hero": 14.6,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "UP against ORBIT",
+        "action": "Left a toy rocket hops and falls back, right the hero waits on its pad",
+        "camera": "Slow 2 % push after the slam"
+      },
+      {
+        "beat": "tanks",
+        "shot": "ROCKET against FUEL + OXYGEN",
+        "action": "Left only an outline and a 10% meter, right two tanks fill and the meter reaches 90%",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "GAS equals ROCKET, badge shows an equals sign",
+        "action": "Fat arrow down on the left through yellow puffs, fat arrow up on the right",
+        "camera": "Shake on ignition"
+      },
+      {
+        "beat": "turn",
+        "shot": "HEIGHT against SIDEWAYS",
+        "action": "Left arrow creeps up, right arrow shoots right while the rocket leans over a dotted arc",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "staging",
+        "shot": "EMPTY TANK against UPPER STAGE",
+        "action": "Left stage goes dark and sinks, right stage lights and its meter fills",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "TOO SLOW against 7.8 KM/S",
+        "action": "Left path falls back to the ground again and again, right path closes into a circle",
+        "camera": "Slow 2 % push, hold"
+      }
+    ]
+  }
+}

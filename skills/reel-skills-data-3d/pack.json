@@ -1,0 +1,115 @@
+{
+  "id": "data-3d",
+  "family": "data-and-charts",
+  "title": "Data in 3D",
+  "tagline": "Extruded bars or stacks in perspective with a slow camera drift.",
+  "best": "Comparing a handful of magnitudes when you want a premium, tactile feel.",
+  "avoid": "Precise reading of small differences. Perspective distorts comparison.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js (in HyperFrames)",
+    "Blender"
+  ],
+  "cost": "free, local, CPU or GPU",
+  "motion": "Bars grow from zero with a staggered ease-out. The camera drifts about 6 degrees across the shot, never more.",
+  "rules": [
+    "Low camera angle, small field of view.",
+    "Value labels sit on top of each bar, facing the camera.",
+    "One light, one soft shadow plane.",
+    "Flat bar colours, no textures."
+  ],
+  "pitfalls": [
+    "Keep labels as 2D overlays so they stay crisp.",
+    "Do not rotate the camera past 10 degrees or the bars stop being comparable."
+  ],
+  "sources": [
+    "its-applied-ai style list (data 3D entries)",
+    "Three.js",
+    "its-applied-ai.com/r/styles #3 \"3D Data Chart\" (Three.js, https://github.com/mrdoob/three.js)"
+  ],
+  "sourceEntry": 3,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A museum model of the numbers. Bars are objects with weight and shadow, and the rocket interacts with them.",
+    "palette": [
+      {
+        "hex": "#e9e4f5",
+        "use": "floor"
+      },
+      {
+        "hex": "#ff7a59",
+        "use": "height"
+      },
+      {
+        "hex": "#5b6cff",
+        "use": "speed"
+      },
+      {
+        "hex": "#22c3a6",
+        "use": "weight after staging"
+      },
+      {
+        "hex": "#2b2250",
+        "use": "ink and weight before staging"
+      },
+      {
+        "hex": "#5fc6ff",
+        "use": "oxygen"
+      },
+      {
+        "hex": "#ffa23f",
+        "use": "fuel"
+      }
+    ],
+    "type": "Bahnschrift bold, value labels stand on top of their bar and face the camera.",
+    "light": "One warm sun from the upper left with a soft shadow, strong lavender sky fill.",
+    "material": "Matte painted wood, roughness 0.75, no textures.",
+    "camera": "34 degree lens, 30 units away, drifts about 6 degrees per beat.",
+    "transition": "Pages rise, 0.4 s.",
+    "sound": "Pulse at 100 bpm, pops as bars land, coin at 90%.",
+    "hero": 14.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Empty chart floor, rocket on the first slot, a translucent blue plate marks 200 km",
+        "action": "Plate fades in with its label",
+        "camera": "Drifts left to right"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Rocket left with open tanks, tower of slabs right",
+        "action": "Nine blue and orange slabs drop and stack with the tank level, one pale slab lands last as the remaining 10%",
+        "camera": "Drifts"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Rocket centre on a single slot",
+        "action": "The bar grows out of the floor and lifts the rocket, height counts in km",
+        "camera": "Drifts, small shake"
+      },
+      {
+        "beat": "turn",
+        "shot": "Two rows of bars, orange height in front, blue speed behind",
+        "action": "Bars grow in a wave while the rocket leans over their tops",
+        "camera": "Drifts"
+      },
+      {
+        "beat": "staging",
+        "shot": "Weight bars step down left to right",
+        "action": "A dark block breaks off at the fourth bar and tumbles to the floor while the stages part above",
+        "camera": "Drifts the other way"
+      },
+      {
+        "beat": "orbit",
+        "shot": "White and blue globe with 48 bars around its waist",
+        "action": "Bars grow outward with speed, the upper stage circles outside them",
+        "camera": "Locked, hold"
+      }
+    ]
+  }
+}

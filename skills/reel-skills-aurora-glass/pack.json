@@ -1,0 +1,110 @@
+{
+  "id": "aurora-glass",
+  "family": "ui-type-abstract",
+  "title": "Aurora & glass",
+  "tagline": "Huge blurred colour fields with frosted cards that blur what is behind them.",
+  "best": "Premium, calm tech and AI content.",
+  "avoid": "Busy information.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "CSS backdrop-filter, or Canvas blur"
+  ],
+  "cost": "free, local",
+  "motion": "Colour blobs drift slowly. Cards fade and rise 20 px. Never fast.",
+  "rules": [
+    "Cards: 14% white fill, blur 26 px, 1.6 px bright hairline.",
+    "Three to four colour blobs.",
+    "Large, short sentences."
+  ],
+  "pitfalls": [
+    "Backdrop blur is expensive. Pre-blur if rendering is slow.",
+    "Keep contrast above 4.5:1."
+  ],
+  "sources": [
+    "mg-styles-15 aurora"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A calm wallpaper that explains a launch. Nothing hurries, glass shows what matters.",
+    "palette": [
+      {
+        "hex": "#1b1446",
+        "use": "night"
+      },
+      {
+        "hex": "#ff8fb1",
+        "use": "rose"
+      },
+      {
+        "hex": "#7a5cff",
+        "use": "violet"
+      },
+      {
+        "hex": "#37c8ff",
+        "use": "cyan"
+      },
+      {
+        "hex": "#ffb35c",
+        "use": "amber"
+      },
+      {
+        "hex": "#36f0b4",
+        "use": "green for orbit"
+      },
+      {
+        "hex": "#ffffff",
+        "use": "glass edge"
+      }
+    ],
+    "type": "Segoe UI Variable Light, one word per scene up to 92 px; captions 46 px without highlight colour.",
+    "light": "Four colour fields move behind the glass, 1 cycle in 20 s. Glass takes their colour and adds a bright upper edge.",
+    "material": "Frosted glass: 14% white, 26 px blur of the background, 1.6 px hairline. Rocket in pearl grey.",
+    "camera": "Locked, objects drift by 10 to 20 px.",
+    "transition": "Cross-fade of colour fields, 0.9 s.",
+    "sound": "Lo-fi bed at 70 bpm, soft chimes, the boom is kept low.",
+    "hero": 14.6,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Rose and cyan fields, rocket behind a wide glass card",
+        "action": "The word orbit? appears in the card",
+        "camera": "Drift"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Amber and blue fields, two glass tubes",
+        "action": "Cyan and amber liquids rise, small capsule rocket beside them shows the 10%",
+        "camera": "Drift"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Coral field",
+        "action": "A glass bar on the floor bends, chips up and down part",
+        "camera": "Drift up"
+      },
+      {
+        "beat": "turn",
+        "shot": "Cyan field",
+        "action": "A capsule forms round the rocket and leans until it lies, sideways",
+        "camera": "Drift right"
+      },
+      {
+        "beat": "staging",
+        "shot": "Violet and green fields",
+        "action": "The capsule narrows in the middle and divides, the lower one loses its colour",
+        "camera": "Drift apart"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Green and violet fields, glass Earth",
+        "action": "The small capsule runs on a hairline ring, 7.8 above, km/s below",
+        "camera": "Drift"
+      }
+    ]
+  }
+}

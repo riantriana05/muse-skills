@@ -1,0 +1,107 @@
+{
+  "id": "shape-morph",
+  "family": "flat-and-sticker",
+  "title": "Shape morph",
+  "tagline": "One shape turns into the next; the trail shows the in-between states.",
+  "best": "Transformations: idea → product, stage 1 → stage 2.",
+  "avoid": "Literal, detailed subjects.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "GSAP MorphSVG or manual path interpolation"
+  ],
+  "cost": "free, local",
+  "motion": "Morph over 18 to 24 frames with an ease-in-out. Colour shifts in the same time.",
+  "rules": [
+    "Soft gradient background, one glowing shape in focus.",
+    "Resample every shape to the same number of points (160 here) and start them at the same corner, or the morph twists.",
+    "One transformation per sentence. A longer chain is fine as long as each stop holds for at least one second.",
+    "Step dots at the bottom show progress."
+  ],
+  "pitfalls": [
+    "Paths need the same point count to morph cleanly.",
+    "Do not morph text."
+  ],
+  "sources": [
+    "mg-styles-15 shape morph"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "One shape, many answers. Each sentence is the next thing the same outline can become.",
+    "palette": [
+      {
+        "hex": "#2a1458",
+        "use": "to #6a2a8c question"
+      },
+      {
+        "hex": "#12305e",
+        "use": "to #1f6f8f tanks"
+      },
+      {
+        "hex": "#5a1638",
+        "use": "to #b2472f fire"
+      },
+      {
+        "hex": "#1a2468",
+        "use": "to #7a3fa8 turn"
+      },
+      {
+        "hex": "#3a1250",
+        "use": "to #c03a6a staging"
+      },
+      {
+        "hex": "#ffffff",
+        "use": "the shape"
+      }
+    ],
+    "type": "Segoe UI bold, 47 px captions, 96 px number inside the shape.",
+    "light": "The shape glows: a 30 px halo in the accent colour and a vertical white-to-tint gradient.",
+    "material": "Soft light on a deep radial gradient. Trails are 8 to 12 thin outlines of earlier states.",
+    "camera": "Fixed view with a slow 2 % push per beat. Step dots at the bottom show the chapter.",
+    "transition": "None for the shape. Only the background colour cross-fades in 0.24 s.",
+    "sound": "Lo-fi bed at 96 bpm, a sparkle at the end of each morph.",
+    "hero": 14.6,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "A dot in a violet field",
+        "action": "The dot stretches into a rocket from the bottom up, window and bands fade in",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Teal field",
+        "action": "The rocket swells into a rounded tank, two liquids rise in it, 90% in the middle",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Red-brown field",
+        "action": "The tank narrows back to the rocket, flame and round glows appear, two thin arrows",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "turn",
+        "shot": "Violet-blue field",
+        "action": "The rocket rises, bends and flattens into a wide arrow; its earlier outlines stay as a ribbon",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "staging",
+        "shot": "Magenta field",
+        "action": "The arrow returns to a rocket that splits in two outlines, the lower one fades with a trail",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Blue field",
+        "action": "The lower piece curls into a circle and becomes the Earth, the upper one orbits with a trail",
+        "camera": "Slow 2 % push"
+      }
+    ]
+  }
+}

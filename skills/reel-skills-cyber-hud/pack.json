@@ -1,0 +1,103 @@
+{
+  "id": "cyber-hud",
+  "family": "ui-type-abstract",
+  "title": "Cyber HUD",
+  "tagline": "Neon wireframe subject, target-lock brackets, radar sweep, one large readout, a faint grid.",
+  "best": "Security, AI, defence-flavoured tech topics.",
+  "avoid": "Warm human stories.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas or SVG"
+  ],
+  "cost": "free, local",
+  "motion": "The scan line draws the body, brackets snap in and settle, the radar sweeps and dots fade behind it. The readout changes only when the picture does.",
+  "rules": [
+    "Cyan on near-black with one alarm red, used once per beat.",
+    "At most four instruments on screen: body, lock, readout, radar. Cut everything that only decorates.",
+    "Monospace labels in uppercase, nothing under 26 px.",
+    "Hidden lines at 20% so the body keeps its volume.",
+    "Scanlines at 18%."
+  ],
+  "pitfalls": [
+    "HUD clutter kills readability. Use at most 4 elements."
+  ],
+  "sources": [
+    "mg-styles-15 cyber"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The system was told to find orbit. It scans, locks, tracks and reports, and it uses red only for what matters now.",
+    "palette": [
+      {
+        "hex": "#03080c",
+        "use": "background"
+      },
+      {
+        "hex": "#34f0ff",
+        "use": "wireframe and frames"
+      },
+      {
+        "hex": "#ff2f4b",
+        "use": "alarm red, once per beat"
+      },
+      {
+        "hex": "#ffb13b",
+        "use": "fuel and flame"
+      },
+      {
+        "hex": "#a9dbe2",
+        "use": "small text"
+      }
+    ],
+    "type": "Cascadia Mono in capitals: 30 px tags, 66 px readout, 40 px captions on a dark strip.",
+    "light": "Only the lines emit light; bloom of 12 px. Hidden lines are drawn at 20%.",
+    "material": "Hull as 13 rings and 12 ribs from a true 3D projection, scanlines at 18%.",
+    "camera": "The model turns at 40 degrees per second, the frame is fixed.",
+    "transition": "Cut with a re-lock: brackets fly in and settle in 0.28 s.",
+    "sound": "Synth bed at 112 bpm, blips for scans, a snap for each lock.",
+    "hero": 18.8,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Empty grid, radar at the upper right",
+        "action": "A scan line rises and draws the wireframe, brackets lock ROCKET, the radar finds ORBIT ?",
+        "camera": "Model turns"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Larger body, lock on the lower half in red",
+        "action": "Amber and cyan rings stack up in the tanks, readout 90% OF WEIGHT",
+        "camera": "Slow turn"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Body over a ground line",
+        "action": "Amber sparks fall, GAS in red down, ROCKET in cyan up",
+        "camera": "Body rises"
+      },
+      {
+        "beat": "turn",
+        "shot": "Body in the centre of an artificial horizon",
+        "action": "The horizon ladder rolls, a red needle runs along the arc, readout in degrees",
+        "camera": "Horizon turns with the body"
+      },
+      {
+        "beat": "staging",
+        "shot": "Body on a diagonal",
+        "action": "The lower part turns red and is tagged EMPTY, the upper part LIGHTER",
+        "camera": "Two locks drift apart"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Wire Earth with coast lines",
+        "action": "Path drawn round it, at full speed it turns red and locks ORBIT",
+        "camera": "Earth turns"
+      }
+    ]
+  }
+}

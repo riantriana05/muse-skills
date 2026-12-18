@@ -1,0 +1,103 @@
+{
+  "id": "glow-particles",
+  "family": "ui-type-abstract",
+  "title": "Glow particles",
+  "tagline": "Thousands of additive points that form the subject, with a spiral tail and bloom.",
+  "best": "Science, energy, galaxy and atom topics.",
+  "avoid": "Anything that needs crisp edges.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js points or Canvas additive blending"
+  ],
+  "cost": "free, local",
+  "motion": "Particles drift into place from random positions over 40 frames, then shimmer.",
+  "rules": [
+    "Additive blending on near-black.",
+    "2 to 3 palette colours, colour means something (fuel, oxygen, structure).",
+    "Keep every point alive through the whole film and move it to its next job instead of fading sets in and out.",
+    "Blur pass for the bloom.",
+    "Use a seed per point so the render is repeatable."
+  ],
+  "pitfalls": [
+    "Seed the particles or each render will differ.",
+    "Do not exceed ~15k particles for previews."
+  ],
+  "sources": [
+    "its-applied-ai: particles"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "Nothing is ever added or removed. The same points are dust, rocket, fuel, exhaust and planet.",
+    "palette": [
+      {
+        "hex": "#04050f",
+        "use": "space"
+      },
+      {
+        "hex": "#e8f6ff",
+        "use": "hull points"
+      },
+      {
+        "hex": "#ff9a3d",
+        "use": "fuel, nose, fins"
+      },
+      {
+        "hex": "#3ad0ff",
+        "use": "oxygen and land"
+      },
+      {
+        "hex": "#4a5cff",
+        "use": "dust and sea"
+      }
+    ],
+    "type": "Segoe UI Light for single words, bold 48 px captions.",
+    "light": "Additive: where points overlap, it gets bright. A faint blue glow in the middle of the frame.",
+    "material": "Soft dots of 2 to 8 px with a white core, each twinkling at its own rate.",
+    "camera": "The body turns at 30 degrees per second, the frame is fixed.",
+    "transition": "Cross-fade of 0.35 s; the points carry the move.",
+    "sound": "Synth bed at 88 bpm, sparkles as points settle.",
+    "hero": 2.8,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "A slowly turning dust disc",
+        "action": "Points fly home over 40 frames and the rocket stands there, orbit?",
+        "camera": "Body turns"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Hull points thin out",
+        "action": "Nine tenths of all points stream from both sides into two tanks, oxygen and fuel, 90%",
+        "camera": "Slow push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Rocket over an invisible floor",
+        "action": "Half of the points pour out of the engine and spread on the floor, down and up",
+        "camera": "Rocket rises"
+      },
+      {
+        "beat": "turn",
+        "shot": "Dark space",
+        "action": "Exhaust points stay behind as a twisting ribbon, sideways",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Rocket on a diagonal",
+        "action": "The lower half dissolves into blue dust and sinks, the upper one burns on",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Points settle as continents and sea",
+        "action": "One ninth becomes the ring, the capsule runs on it",
+        "camera": "Earth turns"
+      }
+    ]
+  }
+}

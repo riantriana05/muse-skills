@@ -1,0 +1,117 @@
+{
+  "id": "pixel-science-3d",
+  "family": "pixel-dot-ascii",
+  "title": "Pixel science 3D",
+  "tagline": "A small 3D render snapped to a 16-colour palette, with one pixel gauge per step and a typed subtitle.",
+  "best": "Science and machines (engines, rockets, circuits) with a gamer feel.",
+  "avoid": "Fine detail.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js small render target + palette quantiser",
+    "HUD drawn in the low-res buffer"
+  ],
+  "cost": "free, local",
+  "motion": "The model turns slowly; gauges tick; particles are single pixels; the subtitle types.",
+  "rules": [
+    "Render at 180 x 320 and scale by exactly 4, so every pixel is square.",
+    "Palette quantise with an ordered dither, using one hard light.",
+    "HUD and text sit on the same pixel grid.",
+    "One instrument per step, and it shows a value the picture also shows."
+  ],
+  "pitfalls": [
+    "The method is inferred from reference reels. Test it on your own scene.",
+    "Integer scale only."
+  ],
+  "sources": [
+    "Reference reels from the author (inferred method)",
+    "pixelfx"
+  ],
+  "authorTested": false,
+  "inferred": true,
+  "direction": {
+    "concept": "A lab film from a 16-colour workstation. One model, one instrument, one fact per step.",
+    "palette": [
+      {
+        "hex": "#1a1c3a",
+        "use": "paper dark"
+      },
+      {
+        "hex": "#2b3166",
+        "use": "grid"
+      },
+      {
+        "hex": "#f2f5e6",
+        "use": "hull"
+      },
+      {
+        "hex": "#d0453c",
+        "use": "red"
+      },
+      {
+        "hex": "#f08a3a",
+        "use": "fuel"
+      },
+      {
+        "hex": "#4f8fd6",
+        "use": "oxygen"
+      },
+      {
+        "hex": "#ffd35a",
+        "use": "values"
+      },
+      {
+        "hex": "#9fd46a",
+        "use": "land"
+      }
+    ],
+    "type": "Bitmap font at 4 px per dot for text and 8 to 12 px for values; step header in a frame.",
+    "light": "One hard sun with a hard shadow, so dithering has a clear edge to describe.",
+    "material": "16 fixed colours with an ordered dither; model with 20 sides and no textures.",
+    "camera": "Turntable at 45 degrees per second, 34 degree lens; a push only for the tanks.",
+    "transition": "Blinds in 8 px steps, 0.35 s.",
+    "sound": "Chip bed at 100 bpm, quiet ticks for the typed subtitle, coin for values.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "STEP 1/6 THE QUESTION, model on a round plate",
+        "action": "The turntable runs, a dotted line leads to ORBIT?",
+        "camera": "Turntable"
+      },
+      {
+        "beat": "tanks",
+        "shot": "STEP 2/6 WHAT IS INSIDE, front removed",
+        "action": "Two bar gauges and both tanks climb together, 90% OF WEIGHT",
+        "camera": "Push from 33 to 25 units"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "STEP 3/6 PUSH",
+        "action": "Square particles fall, GAS with an arrow down, ROCKET with an arrow up",
+        "camera": "Rises"
+      },
+      {
+        "beat": "turn",
+        "shot": "STEP 4/6 TIP OVER, dotted path",
+        "action": "A needle instrument TILT follows the model, value in degrees",
+        "camera": "Follows"
+      },
+      {
+        "beat": "staging",
+        "shot": "STEP 5/6 LET GO",
+        "action": "EMPTY sticks to the falling stage, the SPEED needle moves",
+        "camera": "Pulls back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "STEP 6/6 KEEP FALLING, Earth with a yellow ring",
+        "action": "The upper stage circles, 7.8 KM/S",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

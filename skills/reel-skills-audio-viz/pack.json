@@ -1,0 +1,103 @@
+{
+  "id": "audio-viz",
+  "family": "ui-type-abstract",
+  "title": "Audio visualiser",
+  "tagline": "Radial spectrum bars around a centre disc, a mirrored waveform and a beat counter.",
+  "best": "Music, podcasts, voice-led clips.",
+  "avoid": "Silent content.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "FFT from the real audio file"
+  ],
+  "cost": "free, local",
+  "motion": "Bars are driven by the FFT of the actual audio, smoothed over 3 frames.",
+  "rules": [
+    "Drive the bars with the FFT of the final soundtrack, smoothed over 3 frames. Never with random numbers.",
+    "Give the ring a job: here it is gauge, engine, compass, joint and orbit.",
+    "Hue shifts around the circle, round caps, glow.",
+    "Beat counter in a monospace face.",
+    "Rebuild the spectrum file after every change to the sound (npm run spectrum)."
+  ],
+  "pitfalls": [
+    "Never fake the audio data. Read it from the file."
+  ],
+  "sources": [
+    "its-applied-ai: audio viz"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The soundtrack flies the rocket. What you hear is the same data as what you see.",
+    "palette": [
+      {
+        "hex": "#07071a",
+        "use": "background"
+      },
+      {
+        "hex": "#ff5fa2",
+        "use": "low tones"
+      },
+      {
+        "hex": "#ffd23f",
+        "use": "middle"
+      },
+      {
+        "hex": "#5cd6ff",
+        "use": "high tones"
+      },
+      {
+        "hex": "#f4f2ff",
+        "use": "rocket"
+      }
+    ],
+    "type": "Consolas for the beat counter and labels, Segoe UI Black captions.",
+    "light": "Bars glow by 14 px. The inner disc is lit by the level of the sound.",
+    "material": "Round-capped bars of 8 px, hue by angle; one oscilloscope line under the ring.",
+    "camera": "Locked; the ring scales by 3% with the bass.",
+    "transition": "Cut on the beat.",
+    "sound": "Pulse bed at 120 bpm. Analysed with an FFT at 30 frames per second, smoothed over three frames and stored in spectrum.js.",
+    "hero": 10.5,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Ring with the rocket in its centre, beat counter at the top",
+        "action": "Bars wake up with the first bass note, a yellow ? lands",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Same ring as a gauge",
+        "action": "Only bars up to 90% are lit: cyan for oxygen, orange for fuel",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Ring above, flat row of bars below",
+        "action": "The low tones shoot down as exhaust, the ring lifts",
+        "camera": "Ring rises with the level"
+      },
+      {
+        "beat": "turn",
+        "shot": "Ring as a compass",
+        "action": "The loudest bars wander from top to the right with the rocket",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Two half rings",
+        "action": "The lower half falls and goes grey, the upper one keeps the colours",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth in the centre, ring as orbit",
+        "action": "The capsule runs round, bars rise where it passes",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

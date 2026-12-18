@@ -1,0 +1,106 @@
+{
+  "id": "city-night-glow",
+  "family": "3d-and-cinematic",
+  "title": "City night glow",
+  "tagline": "Dark towers with lit windows, a halo bloom, one bright trail climbing into the sky.",
+  "best": "Cities, tech, nightlife, urban stories.",
+  "avoid": "Anything needing daylight clarity.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js or Blender",
+    "bloom as a blurred additive pass"
+  ],
+  "cost": "free, local",
+  "motion": "Slow push up the street. Windows flicker occasionally. The bright trail climbs.",
+  "rules": [
+    "Windows in two warm and cool colours.",
+    "Bloom at low opacity only.",
+    "Fog matches the sky."
+  ],
+  "pitfalls": [
+    "Too much bloom blows out the whole frame.",
+    "Keep glows additive, small and layered."
+  ],
+  "sources": [
+    "its-applied-ai: Glow City"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A single photograph with the shutter left open. Light is the only actor.",
+    "palette": [
+      {
+        "hex": "#03050f",
+        "use": "night"
+      },
+      {
+        "hex": "#1b2244",
+        "use": "towers"
+      },
+      {
+        "hex": "#ffd9a0",
+        "use": "warm windows"
+      },
+      {
+        "hex": "#8ec9ff",
+        "use": "cool windows"
+      },
+      {
+        "hex": "#ff9a3c",
+        "use": "launch light and trail"
+      },
+      {
+        "hex": "#e2543f",
+        "use": "rocket red"
+      }
+    ],
+    "type": "Segoe UI Semibold, 48 px captions, key words amber.",
+    "light": "Two searchlights, then the engine: at ignition it lights smoke, quay and facades in amber; the Earth has a blue rim.",
+    "material": "Windows in two colours with 8% flicker, bloom only from true light sources, black water that mirrors everything with ripples.",
+    "camera": "Locked tripod across the bay, as a long exposure demands.",
+    "transition": "Fade, 0.5 s.",
+    "sound": "Synth bed at 80 bpm, distant rumble that arrives late.",
+    "hero": 10.3,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Skyline, rocket lit by two beams, reflection in the water",
+        "action": "Beams cross on the nose, windows switch",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "One facade of 17 x 26 windows fills the frame",
+        "action": "Windows switch on as a drawing of the open rocket, cyan and yellow floors climb to 90%",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Skyline again",
+        "action": "Amber light spreads from the pad over city and water",
+        "camera": "Locked, no shake: the light is the event"
+      },
+      {
+        "beat": "turn",
+        "shot": "Same place",
+        "action": "The rocket is only a line of fire that climbs and bends, up and sideways at its sides",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Above the clouds, the city is a red glow below",
+        "action": "A flash at the joint, the line continues thinner",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Night side of the Earth with city lights",
+        "action": "A long amber arc grows round it behind the capsule",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "landing-replay",
+  "family": "3d-and-cinematic",
+  "title": "Event replay",
+  "tagline": "A low-detail 3D reconstruction: the path as a dotted line, ghost positions at fixed intervals, a replay HUD.",
+  "best": "Incident reconstructions, sports plays, \"how it unfolded\".",
+  "avoid": "Content that must look photographic.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js",
+    "HyperFrames for the HUD"
+  ],
+  "cost": "free, local",
+  "motion": "The playhead moves along the path; ghosts appear at each interval; the HUD values tick.",
+  "rules": [
+    "Wireframe ghosts, solid hero.",
+    "Cyan path, red target ring.",
+    "Monospace HUD."
+  ],
+  "pitfalls": [
+    "Mark reconstructions as reconstructions. Do not imply real footage."
+  ],
+  "sources": [
+    "its-applied-ai: replay / reconstruction entries"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "Post-flight review. The distance between ghosts is the argument: wider gaps mean faster.",
+    "palette": [
+      {
+        "hex": "#0e1a24",
+        "use": "space"
+      },
+      {
+        "hex": "#35e0ff",
+        "use": "path and ghosts"
+      },
+      {
+        "hex": "#ffa53c",
+        "use": "fuel and dropped stage"
+      },
+      {
+        "hex": "#ff4a4a",
+        "use": "target ring"
+      },
+      {
+        "hex": "#dfe7ee",
+        "use": "solid craft"
+      },
+      {
+        "hex": "#5b7085",
+        "use": "grid"
+      }
+    ],
+    "type": "Consolas 22 to 30 px for the HUD, Segoe UI bold for captions.",
+    "light": "Neutral key on the solid craft only. Wireframes are unlit.",
+    "material": "Plain matte low-poly body, 1.5 px wireframes, grid floor of 2 units.",
+    "camera": "Free analyst camera: jumps to the best angle for each question, then moves slowly. A 2 % push runs under every beat.",
+    "transition": "Cut, the scrub bar jumps to the next mark.",
+    "sound": "Pulse bed at 104 bpm, a tick per ghost.",
+    "hero": 14.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Grid, wire tower, solid rocket, red ring far above",
+        "action": "The ring is marked target: orbit ?, the scrub bar starts at PAD",
+        "camera": "Slow orbit"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Closer",
+        "action": "Hull turns transparent, tanks fill, panel FUEL+OXYGEN 90%",
+        "camera": "Push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Further back",
+        "action": "Note 1 ghost = 0.4 s; ghosts pile up at first, then spread; GAS down, ROCKET up",
+        "camera": "Rises"
+      },
+      {
+        "beat": "turn",
+        "shot": "Side view",
+        "action": "A fan shows the tilt angle, ghosts follow the bend",
+        "camera": "Follows"
+      },
+      {
+        "beat": "staging",
+        "shot": "Two craft",
+        "action": "Amber ghosts fall with the empty tank, cyan ghosts get wider: wider gaps = faster",
+        "camera": "Pulls back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Wire Earth, red ring",
+        "action": "The craft locks on the ring, TARGET REACHED",
+        "camera": "Slow orbit"
+      }
+    ]
+  }
+}

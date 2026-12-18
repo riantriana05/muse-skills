@@ -1,0 +1,107 @@
+{
+  "id": "math-manim",
+  "family": "data-and-charts",
+  "title": "Math lecture",
+  "tagline": "Equation, curve and construction lines drawn like a short proof.",
+  "best": "Physics, finance maths, short proofs, anything with a formula behind it.",
+  "avoid": "Audiences who skim past formulas, unless the formula is the hook.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Manim",
+    "HyperFrames + KaTeX"
+  ],
+  "cost": "free, local, CPU only",
+  "motion": "Write the axes, Create the curve, then highlight terms of the equation in colour as the narration says them.",
+  "rules": [
+    "Near-black background, serif for maths, one colour per concept.",
+    "Dashed construction lines, small point labels.",
+    "Never more than one equation on screen."
+  ],
+  "pitfalls": [
+    "Colour-code once and keep it for the whole video.",
+    "Big text only. A phone is not a whiteboard."
+  ],
+  "sources": [
+    "Manim",
+    "iart-ai/motion-skills (MIT)"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A lecture that derives the story. Each quantity keeps one colour for the whole video.",
+    "palette": [
+      {
+        "hex": "#101114",
+        "use": "board"
+      },
+      {
+        "hex": "#f2f2ee",
+        "use": "ink"
+      },
+      {
+        "hex": "#f5c542",
+        "use": "mass"
+      },
+      {
+        "hex": "#58c4dd",
+        "use": "velocity"
+      },
+      {
+        "hex": "#83c167",
+        "use": "thrust"
+      },
+      {
+        "hex": "#fc6255",
+        "use": "gas and gravity"
+      }
+    ],
+    "type": "Cambria italic for variables, 52 to 84 px, subscripts at 45%.",
+    "light": "No light source. Thin coloured strokes on near black, the way a lecture animation looks.",
+    "material": "Thin outlines, 3 to 6 px, drawn on by length.",
+    "camera": "Fixed view of the board with a slow 2 % push per beat.",
+    "transition": "Crossfade, 0.4 s.",
+    "sound": "Quiet lo-fi at 78 bpm, soft boom at ignition.",
+    "hero": 14.8,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Axes x and h, rocket outline at the origin",
+        "action": "Outline draws itself, dashed line h = ?, then v = ?",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Rocket left, fraction right",
+        "action": "Fuel mass over total mass, value counts to 0.90 and gets a box",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Vertical axis through the rocket",
+        "action": "Two equal vectors grow in opposite directions, the equation writes itself on top",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "turn",
+        "shot": "Arc in the first quadrant",
+        "action": "Velocity splits into two components that trade length as theta grows",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "staging",
+        "shot": "Rocket on its side above a mass-time graph",
+        "action": "The graph steps down at the red dot, a = F / m gets one arrow up and one down",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth as a thin circle inside a dashed orbit",
+        "action": "Tangent v and inward g turn with the stage, v lands on 7.8 km/s",
+        "camera": "Slow 2 % push, hold"
+      }
+    ]
+  }
+}

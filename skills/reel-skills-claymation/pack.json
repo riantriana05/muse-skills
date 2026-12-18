@@ -1,0 +1,114 @@
+{
+  "id": "claymation",
+  "family": "game-and-retro",
+  "title": "Claymation",
+  "tagline": "Lumpy matte plasticine, fingerprint bumps, warm soft light, slightly crooked shapes.",
+  "best": "Warm, funny, handmade stories.",
+  "avoid": "Precision and tech detail.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js (MeshStandardMaterial + bump map)",
+    "Blender"
+  ],
+  "cost": "free, local, GPU optional",
+  "motion": "Animate at 8 to 12 fps (stop-motion), with a 1 to 2 px jitter on every object per step.",
+  "rules": [
+    "Roughness 1, metalness 0.",
+    "A noisy bump map, never a clean normal.",
+    "Soft warm key and a cool fill.",
+    "Shapes slightly off-axis."
+  ],
+  "pitfalls": [
+    "Smooth 30 fps motion kills the stop-motion feel.",
+    "Keep every shape rounded."
+  ],
+  "sources": [
+    "its-applied-ai: Claymation",
+    "its-applied-ai.com/r/styles #45 \"Claymation\" (rocket launch)"
+  ],
+  "sourceEntry": 45,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A puppet film made on a kitchen table. You should want to press a finger into it.",
+    "palette": [
+      {
+        "hex": "#f3e7d3",
+        "use": "cream clay"
+      },
+      {
+        "hex": "#d9452f",
+        "use": "red clay"
+      },
+      {
+        "hex": "#f5c33b",
+        "use": "yellow"
+      },
+      {
+        "hex": "#4fa6dc",
+        "use": "blue"
+      },
+      {
+        "hex": "#f08a35",
+        "use": "orange"
+      },
+      {
+        "hex": "#86b75a",
+        "use": "hills"
+      },
+      {
+        "hex": "#4b4a55",
+        "use": "charcoal bands"
+      }
+    ],
+    "type": "Cooper Black. Words are pressed into clay tiles; captions cream with a brown outline, 54 px.",
+    "light": "One warm lamp from the upper left with a soft edge, a cool bounce from the right, real shadows on the painted backdrop.",
+    "material": "Roughness 1, no shine. Bump map with finger ridges and dents; every object is 2 to 4 degrees off axis and its surface is re-seeded every fourth picture.",
+    "camera": "Locked on a table tripod with tiny jumps between pictures, as if the table had been bumped.",
+    "transition": "Hard cut. Every scene is a new tabletop, as in a real clay film.",
+    "sound": "Lo-fi bed at 96 bpm, soft thuds and a boing when the pilot reacts.",
+    "hero": 10.4,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Pad of clay, stack-of-blocks tower, cotton clouds on strings",
+        "action": "The pilot looks out of the window, the tile orbit? is placed",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Closer, the front of the hull lifted off",
+        "action": "Blue and orange lumps grow in the tanks, three tiles are pressed on",
+        "camera": "Push in two steps"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Pad with clouds of clay",
+        "action": "New lumps of smoke are added in each picture, the pilot's mouth becomes an O",
+        "camera": "Rocket lifted by its rig wire"
+      },
+      {
+        "beat": "turn",
+        "shot": "Backdrop with painted shadow, a row of clay balls",
+        "action": "The rocket leans on a wire, sideways! hangs from two strings",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Violet backdrop, moon lump",
+        "action": "A strand of clay between the stages stretches and snaps, tile bye!",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Clay Earth with green patches pressed on",
+        "action": "It turns one notch per picture, the rocket goes round it on a wire",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "kinetic-black",
+  "family": "data-and-charts",
+  "title": "Kinetic type on black",
+  "tagline": "Black canvas, huge type that lands word by word with the voice, one word in the accent colour.",
+  "best": "Talking-head-free explainers and hooks. The cheapest style that still feels edited.",
+  "avoid": "Anything that needs a picture to make sense.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "word timestamps from your TTS or Whisper"
+  ],
+  "cost": "free, local, CPU only",
+  "motion": "Each word enters at its timestamp (scale 0.9 → 1, opacity 0 → 1 in 4 to 6 frames). Earlier lines fade to 30%. A thin progress line runs along the bottom.",
+  "rules": [
+    "Pure black, two greys, one accent.",
+    "Heavy condensed or grotesque face, 90 to 200 px.",
+    "Maximum two lines of emphasis on screen at once.",
+    "Keep text inside the safe area (top 14% and bottom 20% stay clear)."
+  ],
+  "pitfalls": [
+    "If words and voice drift, regenerate timestamps. Do not nudge by hand.",
+    "Do not animate every word differently. Pick one entrance and keep it."
+  ],
+  "sources": [
+    "video-talkcraft (link only, license unclear)",
+    "black-canvas kinetic type research notes"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The word does what it means. ROCKET is a rocket, DOWN slams down, DROP loses its letters, EARTH gets an orbit made of the word falling.",
+    "palette": [
+      {
+        "hex": "#000000",
+        "use": "page"
+      },
+      {
+        "hex": "#ffffff",
+        "use": "letters"
+      },
+      {
+        "hex": "#ff4b2b",
+        "use": "everything that burns, drops or matters"
+      },
+      {
+        "hex": "#6b6b70",
+        "use": "secondary"
+      }
+    ],
+    "type": "Impact only, 46 to 330 px, letters stretched 1.35x wide in the stack so the column reads as a hull.",
+    "light": "No light at all. White and orange type on pure black; contrast does the work of light.",
+    "material": "Pure type and three triangles for nose and fins.",
+    "camera": "Fixed view with a slow 2 % push per beat. Scale and position of the words create the depth.",
+    "transition": "Hard cuts on the beat.",
+    "sound": "Epic drums at 96 bpm, thud on every key word, boom on cuts.",
+    "hero": 15.2,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Letter stack centre, black everywhere",
+        "action": "Stack stands, a 360 px question mark slams in at the word orbit",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Stack left, 330 px number right",
+        "action": "The lower letters fill with orange and grey from the bottom while the number counts to 90",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "DOWN in 250 px across the frame",
+        "action": "DOWN falls from above and squashes, the letters G A S pour from the stack, UP rises on both sides",
+        "camera": "Shake for half a second"
+      },
+      {
+        "beat": "turn",
+        "shot": "Stack on an arc from lower left to upper right",
+        "action": "The whole word leans over 69 degrees, SIDEWAYS slides in with three ghost copies",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "staging",
+        "shot": "Stack centre, DROP tilted at the left",
+        "action": "K E T fall and tumble out of frame, GO flickers where the second engine is, LIGHTER lands lower right",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "EARTH in the middle of a thin ring",
+        "action": "The word falling repeats around the ring behind a small red triangle, the number lands on 7.8",
+        "camera": "Slow 2 % push, hold"
+      }
+    ]
+  }
+}

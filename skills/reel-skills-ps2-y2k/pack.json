@@ -1,0 +1,109 @@
+{
+  "id": "ps2-y2k",
+  "family": "game-and-retro",
+  "title": "PS2 / Y2K chrome",
+  "tagline": "Liquid chrome, acid green, silver sparkles, a fake OS window and a bitmap title.",
+  "best": "Early-web nostalgia, tech and gadget topics.",
+  "avoid": "Anything serious or minimal.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "bitmap type (kit/pixel-font.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas gradients, or Three.js with an environment map"
+  ],
+  "cost": "free, local",
+  "motion": "Chrome gradients scroll slowly over the object. Sparkles twinkle in a loop. Windows pop in with a hard cut.",
+  "rules": [
+    "Chrome = a 6-stop linear gradient with a black band.",
+    "Acid green and hot pink accents.",
+    "Grid floor in white lines on pale blue."
+  ],
+  "pitfalls": [
+    "Do not smooth the OS window pixels.",
+    "Keep sparkles small and few."
+  ],
+  "sources": [
+    "its-applied-ai: PS2",
+    "its-applied-ai.com/r/styles #36 \"PS2 Style\" (paper plane world)"
+  ],
+  "sourceEntry": 36,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A launch operated from a year 2000 desktop. Every step is a dialog box, and the rocket obeys.",
+    "palette": [
+      {
+        "hex": "#b8ff1f",
+        "use": "acid green"
+      },
+      {
+        "hex": "#ff3fa4",
+        "use": "hot pink"
+      },
+      {
+        "hex": "#2a6bff",
+        "use": "royal blue"
+      },
+      {
+        "hex": "#f9fdff",
+        "use": "chrome light"
+      },
+      {
+        "hex": "#0c1420",
+        "use": "chrome black band"
+      },
+      {
+        "hex": "#9fc3e8",
+        "use": "chrome sky"
+      }
+    ],
+    "type": "Bitmap captions in dark boxes; window text in Verdana with a gradient title bar.",
+    "light": "A studio sky reflected in chrome: light sky, hard black horizon band, pale floor. The band slides while the rocket moves.",
+    "material": "Liquid chrome as a six-stop gradient with a black band. Smoke is a chrome metaball puddle. White line grid floor, orbit rings as thin glass bands.",
+    "camera": "Locked; the floor grid scrolls.",
+    "transition": "Cut, windows open without animation.",
+    "sound": "Pulse bed at 138 bpm, interface clicks, sparkle on glints.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Pale blue sky, chrome rocket on the grid",
+        "action": "WELCOME asks Destination? and orbit is typed",
+        "camera": "Grid scrolls slowly"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Lilac sky, open rocket with pink and blue tanks",
+        "action": "LOADING... runs to 90%, PROPERTIES lists oxygen, fuel and all the rest",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Pink sky",
+        "action": "GAS.EXE shows down, ROCKET.EXE shows up, a chrome wave spreads over the floor",
+        "camera": "Locked, shake 5 px"
+      },
+      {
+        "beat": "turn",
+        "shot": "Mint sky",
+        "action": "The slider in ROTATE is dragged from up to sideways and the rocket turns with it, leaving chrome echoes",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Blue sky",
+        "action": "CONFIRM asks Delete stage_1?, after the click it reads DELETED, you are lighter now",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Night blue grid, chrome Earth with green continents",
+        "action": "ORBIT.SCR shows the speed, the capsule rides a green ring",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

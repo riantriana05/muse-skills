@@ -1,0 +1,113 @@
+{
+  "id": "cartoon-3d",
+  "family": "3d-and-cinematic",
+  "title": "Toon 3D",
+  "tagline": "Cel-shaded 3D with a hard terminator, ink outline, rim light and chibi proportions.",
+  "best": "Character stories, friendly explainers.",
+  "avoid": "Realism.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Blender (EEVEE) or Three.js MeshToonMaterial",
+    "HyperFrames assembly"
+  ],
+  "cost": "free, local, GPU helps",
+  "motion": "Characters act on short clips (idle, walk, point). Camera uses simple cuts and slow pushes.",
+  "rules": [
+    "3 to 4 shading bands.",
+    "Inverted-hull outline.",
+    "Cool rim light.",
+    "Rounded proportions."
+  ],
+  "pitfalls": [
+    "Outlines break at very small sizes.",
+    "Keep face morphs simple."
+  ],
+  "sources": [
+    "Author Blender story kit",
+    "its-applied-ai cartoon 3D"
+  ],
+  "authorTested": true,
+  "inferred": false,
+  "direction": {
+    "concept": "Saturday-morning series, episode one. Captain wants to go to orbit, Bolt does the maths and gets blown over.",
+    "palette": [
+      {
+        "hex": "#3aa7ff",
+        "use": "day sky"
+      },
+      {
+        "hex": "#7ed957",
+        "use": "hills"
+      },
+      {
+        "hex": "#fff6e8",
+        "use": "hull"
+      },
+      {
+        "hex": "#ff5a5f",
+        "use": "red"
+      },
+      {
+        "hex": "#ff8a3d",
+        "use": "suit and flame"
+      },
+      {
+        "hex": "#4b3f8f",
+        "use": "outline and bands"
+      },
+      {
+        "hex": "#ffc83d",
+        "use": "yellow ring"
+      }
+    ],
+    "type": "Arial Rounded / Baloo, 54 px, white with an indigo outline. Comic words as stickers.",
+    "light": "Hard key from the upper left, terminator as one clean edge, pale blue rim on the right.",
+    "material": "Toon ramp with four steps, inverted-hull outline of 3 px in indigo, no textures.",
+    "camera": "Shoulder height of the characters, 36 degree lens, short pushes.",
+    "transition": "Iris on the character who speaks next, 0.45 s.",
+    "sound": "Pulse bed at 120 bpm, boings and pops, big cartoon boom.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Pad with both characters in front of the rocket",
+        "action": "Captain looks up, a ? pops over its head, Bolt blinks",
+        "camera": "Push 1 unit"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Burst background, open rocket",
+        "action": "Captain points at the tanks while they fill, 90% sticker",
+        "camera": "Push toward the tanks"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Low angle with smoke balls",
+        "action": "FWOOM!, Captain is in the window, Bolt is blown over in the foreground",
+        "camera": "Shake and tilt"
+      },
+      {
+        "beat": "turn",
+        "shot": "Sky with streaks",
+        "action": "wheee!, the rocket leans, smoke balls in a row behind it",
+        "camera": "Flies alongside"
+      },
+      {
+        "beat": "staging",
+        "shot": "Violet space, yellow moon",
+        "action": "POP!, the stage spins away, Captain looks back",
+        "camera": "Slow pull back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth with a highlight",
+        "action": "Captain sits on the nose and swings both legs, speed on top",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

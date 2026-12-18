@@ -1,0 +1,111 @@
+{
+  "id": "billboard-2-5d",
+  "family": "3d-and-cinematic",
+  "title": "2.5D billboards",
+  "tagline": "Flat 2D sprites standing in a real 3D world; the camera moves and layers slide at different speeds.",
+  "best": "Animated 2D characters in a world with depth. Cheap but rich.",
+  "avoid": "Camera moves that look behind the sprites.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js or React Three Fiber",
+    "HyperFrames"
+  ],
+  "cost": "free, local",
+  "motion": "Sprites are planes facing the camera. Slide the camera 3 to 6 units sideways: the near layers move more than the far ones.",
+  "rules": [
+    "Four or more depth layers.",
+    "Sprites use alpha textures.",
+    "A grid or ground plane for scale."
+  ],
+  "pitfalls": [
+    "Never rotate the camera more than about 15 degrees or the planes reveal themselves.",
+    "Keep sprite resolution at 2x."
+  ],
+  "sources": [
+    "Finn notes W05, 2.5D character clips research"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A stage set outdoors. Everything is a painted board on a stick, and the sun proves it.",
+    "palette": [
+      {
+        "hex": "#8fd3ea",
+        "use": "sky"
+      },
+      {
+        "hex": "#f9dcb8",
+        "use": "horizon"
+      },
+      {
+        "hex": "#3f9b6b",
+        "use": "pines"
+      },
+      {
+        "hex": "#f7b733",
+        "use": "flowers, flame"
+      },
+      {
+        "hex": "#f2684a",
+        "use": "rocket and signs"
+      },
+      {
+        "hex": "#fbd3a6",
+        "use": "clouds at dusk"
+      },
+      {
+        "hex": "#22335e",
+        "use": "night"
+      }
+    ],
+    "type": "Trebuchet MS bold, 52 px. Place names are painted on wooden signs.",
+    "light": "Sun behind the boards: long shadows fall toward the viewer on the lawn grid.",
+    "material": "Alpha-cut painted planes with a slightly darker edge; lawn with a chalk grid for scale.",
+    "camera": "Trucks right by 3 to 6 units per beat, never rotates, so the layers separate.",
+    "transition": "Slide, 0.4 s.",
+    "sound": "Lo-fi bed at 100 bpm, wooden pops for boards.",
+    "hero": 2.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Flowers in front, sign ORBIT?, two spectators, rocket, pines, clouds: six depths",
+        "action": "Boards sway a little, a spectator lifts an arm",
+        "camera": "Truck right 3 units"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Closer, the rocket board has a window with two tanks",
+        "action": "Levels rise, the sign reads 90%",
+        "camera": "Truck and push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Same meadow",
+        "action": "Cloud boards pop up on sticks, the sign flips to UP!, the rocket board lifts",
+        "camera": "Tilts up"
+      },
+      {
+        "beat": "turn",
+        "shot": "Sky with balloons, birds and clouds",
+        "action": "Round boards mark the path",
+        "camera": "Truck right 6 units"
+      },
+      {
+        "beat": "staging",
+        "shot": "Dusk above the clouds, large moon",
+        "action": "Two boards drift apart at different depths",
+        "camera": "Truck right"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Star boards, Earth as a disc with a dotted ring",
+        "action": "The rocket passes in front of and behind the disc",
+        "camera": "Truck right 2 units"
+      }
+    ]
+  }
+}

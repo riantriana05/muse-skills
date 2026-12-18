@@ -1,0 +1,103 @@
+{
+  "id": "retro-collage",
+  "family": "paper-and-print",
+  "title": "Retro collage",
+  "tagline": "Torn newsprint, a halftone photo cut-out, tape, a stamped red circle and a wrong-sized headline.",
+  "best": "History, opinion, culture, anything vintage.",
+  "avoid": "Clean corporate topics.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas halftone and torn-edge paths"
+  ],
+  "cost": "free, local",
+  "motion": "Pieces slap onto the canvas one at a time with a 1-frame flash. Hold each state for 6 or more frames. The camera never moves.",
+  "rules": [
+    "Newsprint texture, desaturated base.",
+    "Photos are halftoned and cut out with a white border.",
+    "Impact headline and a serif caption.",
+    "Tape and stamp for accent."
+  ],
+  "pitfalls": [
+    "Use public-domain or original images. Never real people without rights.",
+    "Do not tween pieces smoothly."
+  ],
+  "sources": [
+    "mg-styles-15 collage"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The launch as it would run through one day of a newspaper: news, engineering, extra edition, sports, lost and found, and the front page again.",
+    "palette": [
+      {
+        "hex": "#e9dfc8",
+        "use": "newsprint"
+      },
+      {
+        "hex": "#1d1a17",
+        "use": "ink"
+      },
+      {
+        "hex": "#c8321f",
+        "use": "strips and stamps"
+      },
+      {
+        "hex": "#d9a441",
+        "use": "mustard disc"
+      },
+      {
+        "hex": "#4d7f7c",
+        "use": "second strip colour"
+      }
+    ],
+    "type": "Impact strips rotated 2 to 5 degrees, Georgia page header and caption. Stamps in a ring with worn edges.",
+    "light": "Flat copy-stand light. Cut-outs drop a hard 6 px shadow.",
+    "material": "Photos are 5 px halftone in black only, cut with a 10 px white border. Newsprint has columns of invented text too small to read and a brown cast that changes per page.",
+    "camera": "Locked. Only the pieces move, at 8 pictures per second.",
+    "transition": "Hard cut on the beat to the next page.",
+    "sound": "Lo-fi bed at 112 bpm, thud for each strip, heavier thump for stamps.",
+    "hero": 18.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Header THE DAILY ORBIT, rocket cut-out before a mustard disc",
+        "action": "HOW? slaps on, a pointing hand slides in, an ORBIT? stamp lands",
+        "camera": "Locked, 1-frame flash per slap"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Header ENGINEERING PAGE, rocket taped at the nose and opened",
+        "action": "Tank photos darken as they fill, strips 90%, FUEL and + OXYGEN land, stamp HEAVY",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Header EXTRA! EXTRA!, row of smoke cut-outs along the bottom",
+        "action": "GAS DOWN! slaps left, ROCKET UP! slaps right as the rocket climbs",
+        "camera": "Locked, 6 px shake"
+      },
+      {
+        "beat": "turn",
+        "shot": "Header SPORTS: RACING, tinted green",
+        "action": "Ghost prints of the rocket show the bend, SIDEWAYS! slaps across, the hand points right",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Header LOST AND FOUND",
+        "action": "DROP IT!, the two halves separate and LIGHTER = FASTER lands over the empty one",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "THE DAILY ORBIT again, halftone Earth in the middle",
+        "action": "7.8 KM/S strip, capsule on a red dashed ring, stamp ARRIVED",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

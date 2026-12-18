@@ -1,0 +1,110 @@
+{
+  "id": "paper-relief-map",
+  "family": "paper-and-print",
+  "title": "Paper relief map",
+  "tagline": "Contours as stacked sheets of paper with real shadows, a dotted route, a pop-up label.",
+  "best": "Places, terrain, spread of something over land.",
+  "avoid": "Anything not geographic.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas layered shadows, or Blender with displaced planes"
+  ],
+  "cost": "free, local",
+  "motion": "Layers rise one by one with a small overshoot. A dotted route draws across the top.",
+  "rules": [
+    "One colour per elevation band, getting lighter towards the top.",
+    "Shadow blur 16 px, offset 12 px.",
+    "Sea has faint wave lines."
+  ],
+  "pitfalls": [
+    "Shadows must fall the same direction on every layer.",
+    "Do not use real borders unless you have a source."
+  ],
+  "sources": [
+    "its-applied-ai: Paper Relief Map, Paper Pop-Up"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A museum relief map. The higher the rocket, the further its shadow slides from it, so the viewer reads height without one number.",
+    "palette": [
+      {
+        "hex": "#a9cdd3",
+        "use": "sea"
+      },
+      {
+        "hex": "#dfe3c3",
+        "use": "beach"
+      },
+      {
+        "hex": "#a9bf86",
+        "use": "lowland"
+      },
+      {
+        "hex": "#c9b184",
+        "use": "hills"
+      },
+      {
+        "hex": "#cf4632",
+        "use": "route and pins"
+      },
+      {
+        "hex": "#e7a64a",
+        "use": "fuel"
+      },
+      {
+        "hex": "#2c3a3f",
+        "use": "deep space"
+      }
+    ],
+    "type": "Georgia bold captions on cream card, 47 px. Map labels on folded tags with a pin point.",
+    "light": "Single light from the top left at about 35 degrees. Shadow offset is proportional to height: 12 px for a land band, up to 120 px for the rocket.",
+    "material": "Stacked card with fibre, one colour per height band, lighter toward the top; sea has faint printed wave lines.",
+    "camera": "Exactly vertical. In beat 2 the map is cut and shown from the side as a section. A 2 % push runs under every beat.",
+    "transition": "Cross-fade of 0.4 s while the land slides out underneath.",
+    "sound": "Lo-fi bed at 86 bpm, paper pops as bands stack.",
+    "hero": 14.6,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Island in five card bands left of centre, rocket lying on the pad ring, tag launch pad",
+        "action": "Bands rise one by one, the rocket is placed last",
+        "camera": "Slow 2 % push from above"
+      },
+      {
+        "beat": "tanks",
+        "shot": "The same card cut open: strips of soil below, rocket standing, pile of ten strips at the right",
+        "action": "Nine coloured strips land on one white strip, 90% above them",
+        "camera": "Side section, slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Island from above, round paper clouds around the pad",
+        "action": "Clouds unroll outward, the shadow of the rocket starts to leave it, tags rocket up and gas down",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "turn",
+        "shot": "The island leaves to the left, open sea",
+        "action": "Rocket points right on a dotted red route, its shadow is now a hand width away",
+        "camera": "Map scrolls left under the rocket"
+      },
+      {
+        "beat": "staging",
+        "shot": "Open sea",
+        "action": "The empty stage turns and its shadow closes in on it while the shadow of the upper stage stays far",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Dark card, Earth as stacked blue rings with raised continents",
+        "action": "The capsule follows red pins that form a full ring",
+        "camera": "Slow 2 % push"
+      }
+    ]
+  }
+}

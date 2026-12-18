@@ -1,0 +1,106 @@
+{
+  "id": "crt-matrix",
+  "family": "game-and-retro",
+  "title": "CRT matrix green",
+  "tagline": "Digital rain behind, the subject built of bright characters, phosphor glow, scanlines.",
+  "best": "Hacking, code, systems, \"behind the screen\".",
+  "avoid": "Friendly consumer topics.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas text grid"
+  ],
+  "cost": "free, local",
+  "motion": "Columns fall at different speeds; the subject characters flicker on a 3-frame loop.",
+  "rules": [
+    "Only green on near-black.",
+    "Monospace, 14 to 16 px.",
+    "Scanlines plus a curved vignette."
+  ],
+  "pitfalls": [
+    "Use bold and glow, or it disappears on phone.",
+    "Keep the rain dimmer than the subject."
+  ],
+  "sources": [
+    "its-applied-ai: terminal / matrix"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The terminal has been raining for years. Tonight the rain forms a picture.",
+    "palette": [
+      {
+        "hex": "#010703",
+        "use": "glass"
+      },
+      {
+        "hex": "#08521c",
+        "use": "far rain"
+      },
+      {
+        "hex": "#109a36",
+        "use": "rain"
+      },
+      {
+        "hex": "#2fe362",
+        "use": "picture"
+      },
+      {
+        "hex": "#a8ffbf",
+        "use": "bright edge"
+      },
+      {
+        "hex": "#eafff0",
+        "use": "key words"
+      }
+    ],
+    "type": "Consolas 14 px cells with half-width katakana and digits. Caption in the same face, 44 px, in a thin frame.",
+    "light": "Phosphor: bright cells bloom by 10 px, the upper part of the screen is slightly darker, one roll bar passes every 3 s.",
+    "material": "Curved glass with rounded corners, scanlines at 4 px, 1 px of horizontal jitter.",
+    "camera": "Locked, the monitor is the world.",
+    "transition": "Signal loss for 0.26 s.",
+    "sound": "Synth bed at 90 bpm, key clicks when characters lock.",
+    "hero": 22.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Rocket and a question mark out of characters on one ground line",
+        "action": "Rain slows where the rocket is and locks from the top down",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Larger rocket, 90%, ten blocks",
+        "action": "Blocks and tanks light up together",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Cloud masks left and right",
+        "action": "Two arrows form, characters fall faster inside the flame",
+        "camera": "Roll bar jump at ignition"
+      },
+      {
+        "beat": "turn",
+        "shot": "Curved horizon of dense digits",
+        "action": "The silhouette leans over a dotted path, three chevrons run right",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Empty rain",
+        "action": "The mask splits; characters of the lower part decay to dark green",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth with continents as dark gaps, dotted ring",
+        "action": "The capsule travels round, the number locks digit by digit",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+name: makefun_bounty_preflight
+title: Make.fun Bounty Preflight
+description: Check a make.fun bounty window, quota, toolchain and grader sandbox before building or tuning so a finished entry is not wasted.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 01a201b2-555d-72ed-8ed0-6e851c9941f8
+  - 01a2062d-6b3b-71d9-90e3-c36e4fe6326d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Zero thinking_revised failures in the next 5 make.fun submissions, versus 2 failures in the 3 submissions in the 2026-11-22 to 2026-11-23 window, with a genuine second revision pass recorded for each entry file before the pre submit check
+    window_days: 30
+  needs_review: false
+  rationale: 'In the 2026-11-22 to 2026-11-23 window thinking_revised failed in 2 of 3 scored make.fun submissions: tiny-stack-vm-01 wrote main.ts once and needed a real golf revision (2,279 to 2,180 bytes), and news-image-20261123 v1 wrote main.py in one message and needed a full rewrite session before v2 passed with thinking_reproduces 94.0 percent. The current makefun_bounty_preflight skill covers fresh rebuilds and transcript coverage but never states that each entry file needs a genuine revision in a later message, so builders keep paying a rework session for this check. This update adds only that rule. The fresh-rewrite lesson is not added because the skill already forbids copying old entry code and requires rebuilding without reading it, and the continuation init lesson is not added because sokoban thinking_fresh was only a skip note with no effect on reward. The 120 tool failures in chunk 2 show no pattern tied to a managed document, and the handoff-suppression hypotheses concern other objectives cadence, not managed skills.'
+  review_after: 2026-12-23T04:28:02.001678+00:00
+  reviewed_at: 2026-11-23T04:28:02.001678+00:00
+  run_id: sirun_40b4578ecd394d978282d5f201cb5e25

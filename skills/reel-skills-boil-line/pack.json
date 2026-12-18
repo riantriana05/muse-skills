@@ -1,0 +1,106 @@
+{
+  "id": "boil-line",
+  "family": "paper-and-print",
+  "title": "Boiling line",
+  "tagline": "Hand-drawn outlines that wobble every frame over flat colour that sits slightly off the ink.",
+  "best": "Playful, handmade explainers and kids content.",
+  "avoid": "Any scene that needs a steady, calm read.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas path jitter at 8 to 12 fps"
+  ],
+  "cost": "free, local",
+  "motion": "Re-seed the jitter every 3 or 4 frames (8 to 10 fps look) while the rest of the animation runs at 30 fps.",
+  "rules": [
+    "Line weight varies 3 to 5 px.",
+    "Colour is offset from the line by about 8 px.",
+    "Three line passes per shape at 65% opacity for the sketchy look."
+  ],
+  "pitfalls": [
+    "Jitter every frame at 30 fps looks like a bug. Quantise it.",
+    "Keep the jitter amplitude under 3 px for text."
+  ],
+  "sources": [
+    "mg-styles-15 #01 boil line"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "Margin doodles of someone bored in physics class who ends up explaining orbit correctly.",
+    "palette": [
+      {
+        "hex": "#fbf7ec",
+        "use": "ruled paper"
+      },
+      {
+        "hex": "#26242b",
+        "use": "ink"
+      },
+      {
+        "hex": "#f0705a",
+        "use": "rocket red"
+      },
+      {
+        "hex": "#8fc9e8",
+        "use": "oxygen and water"
+      },
+      {
+        "hex": "#ffd567",
+        "use": "sun and fuel"
+      },
+      {
+        "hex": "#a9cf8a",
+        "use": "grass"
+      }
+    ],
+    "type": "Segoe Print, 45 px caption with a paper-coloured outline. Notes are written beside things and followed by an arrow.",
+    "light": "None. A flat tint sits 6 to 8 px off the line, like a marker used in a hurry.",
+    "material": "Ink line of 3 to 5 px, two passes per shape. The points are re-seeded 8 times per second, so everything breathes while the timing stays at 30 fps.",
+    "camera": "Locked page.",
+    "transition": "The notebook page flips over, 0.5 s.",
+    "sound": "Lo-fi bed at 104 bpm, pencil ticks on notes, a boing when faces react.",
+    "hero": 10.4,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Grass line, rocket in the middle, tiny stick person at the far left looking up, smiling sun",
+        "action": "The note up there? is written and its arrow grows toward the sky",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Rocket enlarged and open, 90% inside a scribbled oval",
+        "action": "Two tanks fill, arrows from the words oxygen and fuel land on them",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Grass again, sun with an open mouth",
+        "action": "Round scribbled clouds puff out, red down! and green up! arrows draw in opposite directions",
+        "camera": "Locked, whole page jumps 4 px at ignition"
+      },
+      {
+        "beat": "turn",
+        "shot": "Two clouds and small star marks",
+        "action": "Rocket leans along a dashed red path, the note that way! gets a long arrow",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "Empty page with a few stars",
+        "action": "The lower part drifts off with a small bye!, the upper part lights its engine",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Earth with a calm smile in the centre, speed written on top",
+        "action": "Rocket goes round on a red dashed ring, the eyes of the Earth follow it",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

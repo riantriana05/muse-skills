@@ -1,0 +1,112 @@
+{
+  "id": "code-live-split",
+  "family": "pixel-dot-ascii",
+  "title": "Code live split",
+  "tagline": "The result renders on top while the code that makes it types out underneath, a small mascot in the corner.",
+  "best": "Coding explainers and \"how I built it\".",
+  "avoid": "Non-technical viewers.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "typewriter with real syntax highlighting"
+  ],
+  "cost": "free, local",
+  "motion": "Lines type at 20 to 30 characters per second. When a line is finished the top half updates.",
+  "rules": [
+    "Top 55% is the result, bottom 45% is the editor.",
+    "Run the code you show. Compile the finished lines and let them draw the picture, or do not show code at all.",
+    "At most five short lines per beat, at 30 px or more.",
+    "Editor uses a dark syntax theme.",
+    "Mascot in a corner, never on the code."
+  ],
+  "pitfalls": [
+    "The code on screen must really produce the result.",
+    "Minimum 25 px font."
+  ],
+  "sources": [
+    "Reference reel from the author (inferred method)"
+  ],
+  "authorTested": false,
+  "inferred": true,
+  "direction": {
+    "concept": "Live coding a launch in 26 lines. Remove a line and that part of the picture disappears.",
+    "palette": [
+      {
+        "hex": "#0f1120",
+        "use": "editor"
+      },
+      {
+        "hex": "#82aaff",
+        "use": "functions"
+      },
+      {
+        "hex": "#c3e88d",
+        "use": "strings"
+      },
+      {
+        "hex": "#f78c6c",
+        "use": "numbers"
+      },
+      {
+        "hex": "#c792ea",
+        "use": "keywords"
+      },
+      {
+        "hex": "#ffd166",
+        "use": "cursor and key words"
+      },
+      {
+        "hex": "#ff6b6b",
+        "use": "rocket red"
+      }
+    ],
+    "type": "Cascadia Mono 31 px for code, never smaller; captions Segoe UI 44 px.",
+    "light": "Flat illustration above, dark editor below.",
+    "material": "Simple vector scene with one-tone shading, editor with line numbers and a highlighted current line.",
+    "camera": "Locked split: 55% result, 45% code.",
+    "transition": "Cut above, the code scrolls on below so the program stays one file.",
+    "sound": "Lo-fi bed at 94 bpm, one key click per two characters.",
+    "hero": 10.8,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Empty dark result, empty file",
+        "action": "sky, ground, stand(rocket), ask(\"orbit?\"): each finished line adds its part",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Rocket on the hill",
+        "action": "open(rocket), level = pump(t) * 0.9, two fills: the tanks follow the variable",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Same hill at dusk",
+        "action": "fire(engine1, DOWN), lift(rocket, height), smoke(t): first flame, then height, then smoke",
+        "camera": "Locked"
+      },
+      {
+        "beat": "turn",
+        "shot": "Open sky",
+        "action": "turn(rocket, tilt) leans it, trail(\"gold\") adds the path, show prints degrees",
+        "camera": "Locked"
+      },
+      {
+        "beat": "staging",
+        "shot": "High sky",
+        "action": "if (empty(tank1)) drop(tank1): the condition becomes true and the stage falls",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Space",
+        "action": "planet(\"earth\"), orbit(rocket, speed): the ring appears with that line",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

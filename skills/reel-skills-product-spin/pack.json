@@ -1,0 +1,108 @@
+{
+  "id": "product-spin",
+  "family": "3d-and-cinematic",
+  "title": "Product spin",
+  "tagline": "Glossy metal hero on a seamless dark backdrop, big soft key light and a faint floor reflection.",
+  "best": "Product reveals, ads, launches.",
+  "avoid": "Matte, shapeless objects.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Blender or Three.js (environment map)"
+  ],
+  "cost": "free, local, GPU helps",
+  "motion": "Turntable rotation 360 degrees over the clip or an orbit camera. Highlights slide across the surface.",
+  "rules": [
+    "Bright rim light in a cool colour.",
+    "Floor reflection at 20% opacity.",
+    "Minimal type in a thin weight."
+  ],
+  "pitfalls": [
+    "A bad environment map makes metal look grey. Add real highlight shapes."
+  ],
+  "sources": [
+    "Finn notes G06",
+    "its-applied-ai product entries",
+    "its-applied-ai.com/r/styles #12 \"CGI Product\" (Three.js, https://github.com/mrdoob/three.js)"
+  ],
+  "sourceEntry": 12,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The launch as a watch commercial. The object stays calm, the light moves.",
+    "palette": [
+      {
+        "hex": "#050608",
+        "use": "studio black"
+      },
+      {
+        "hex": "#d9dee6",
+        "use": "brushed steel"
+      },
+      {
+        "hex": "#16181d",
+        "use": "black lacquer"
+      },
+      {
+        "hex": "#e2aa62",
+        "use": "brass and key words"
+      },
+      {
+        "hex": "#4fb0ff",
+        "use": "oxygen and flame"
+      },
+      {
+        "hex": "#ffa23f",
+        "use": "fuel"
+      }
+    ],
+    "type": "Segoe UI Light, 48 px captions, 90 px numbers, one thin brass rule.",
+    "light": "Two strip softboxes and a cool rim, all seen as reflections. Nothing lights the background except a faint blue glow.",
+    "material": "Anisotropic steel at roughness 0.25, lacquer with clearcoat, brass rings. Floor mirrors at 20% and fades after one rocket width.",
+    "camera": "Orbit of 40 to 70 degrees per beat on a 28 degree lens, speed constant.",
+    "transition": "Dip to black, 0.5 s.",
+    "sound": "Epic bed at 76 bpm, a low shimmer when a highlight crosses, muted engine.",
+    "hero": 10.4,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Full object on a mirror floor",
+        "action": "A highlight walks from the fin to the nose",
+        "camera": "Orbit 50 degrees"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Waist of the rocket, sleeve open",
+        "action": "Blue and amber volumes light up inside, 90% - fuel and oxygen",
+        "camera": "Push and orbit 20 degrees"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Full object, fins at the lower third",
+        "action": "A blue-white flame ignites, rings of light run over the floor",
+        "camera": "Rises slowly"
+      },
+      {
+        "beat": "turn",
+        "shot": "Object lies on a diagonal, word sideways",
+        "action": "Strip light runs along the whole body once",
+        "camera": "Orbit along the axis"
+      },
+      {
+        "beat": "staging",
+        "shot": "Two parts, word lighter",
+        "action": "The joint opens like a watch case, second flame",
+        "camera": "Slow pull back"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Black globe with steel continents, hairline ring",
+        "action": "The upper part crosses the highlight",
+        "camera": "Orbit 15 degrees"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "game-story-shorts",
+  "family": "game-and-retro",
+  "title": "Voxel game shorts",
+  "tagline": "Voxel world of cubes with per-block colour noise and chunky outlined HUD text.",
+  "best": "Story shorts set in blocky game worlds.",
+  "avoid": "Brand-sensitive content. Do not use real game assets.",
+  "stack": [
+    "three.js (kit/vendor, through kit/story-3d.js)",
+    "Canvas 2D for captions and overlays (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "Three.js",
+    "Blender (cubes, no textures from games)"
+  ],
+  "cost": "free, local",
+  "motion": "Camera orbits slowly; blocks build or break in waves. Captions are big and outlined.",
+  "rules": [
+    "Cubes with ±7% colour noise.",
+    "Hemisphere + one directional light.",
+    "Thick outlined caption.",
+    "Textures are 16 x 16, painted in code with per-pixel noise, drawn nearest-neighbour. Build your own cube mobs and blocks.",
+    "Open in first person (hands, hotbar, hearts) and cut to third person to show the whole scene.",
+    "HUD numbers (counts, hearts) change on the beat of the sound, and a doubling count (1, 2, 4, 8, ...) is an easy, readable gag."
+  ],
+  "pitfalls": [
+    "Never use assets or skins from a commercial game.",
+    "Keep poly count low.",
+    "The reference repo (claude-shorts-skills) is a look reference only. No game textures, skins or code are copied here."
+  ],
+  "sources": [
+    "Finn Blender workflows W04, W06 to W08 (concepts only)"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "studies": [
+    "voxel-hens"
+  ],
+  "direction": {
+    "concept": "Somebody plays a block game and beats it by reaching orbit. Every lesson is a game mechanic.",
+    "palette": [
+      {
+        "hex": "#5f9df0",
+        "use": "sky"
+      },
+      {
+        "hex": "#6fb03f",
+        "use": "grass"
+      },
+      {
+        "hex": "#8c6239",
+        "use": "earth"
+      },
+      {
+        "hex": "#ece9e0",
+        "use": "quartz white"
+      },
+      {
+        "hex": "#d13a2f",
+        "use": "red blocks"
+      },
+      {
+        "hex": "#3c4048",
+        "use": "dark blocks"
+      },
+      {
+        "hex": "#ffe14a",
+        "use": "key words"
+      }
+    ],
+    "type": "Bitmap font with a hard shadow, 4 px pixels. Toasts in a dark box with an icon.",
+    "light": "One sun from the upper left, hemisphere fill, darker underside of blocks. No bloom.",
+    "material": "16 x 16 textures with pixel noise and nearest-neighbour sampling, rendered at 360 x 640 and doubled.",
+    "camera": "First person at eye height with hand bob, third person for the flight.",
+    "transition": "Hard cut, like jumping between two saved clips of a game.",
+    "sound": "Chip bed at 118 bpm, block clicks, coin for toasts, hurt sound when hearts drop.",
+    "hero": 6.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "First person: meadow, red tower, nearly finished rocket",
+        "action": "The hand places the last white blocks, crosshair follows",
+        "camera": "Hand bob, small turn"
+      },
+      {
+        "beat": "tanks",
+        "shot": "The player steps close, the front wall breaks block by block",
+        "action": "Water-blue and lava-orange fill the shafts, the XP number runs to 90",
+        "camera": "Step forward"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Further back",
+        "action": "White particle blocks burst, three hearts are lost, the rocket leaves",
+        "camera": "Looks up, shake"
+      },
+      {
+        "beat": "turn",
+        "shot": "Third person in the air, landscape far below",
+        "action": "A chain of white blocks marks the path, SIDEWAYS",
+        "camera": "Flies alongside"
+      },
+      {
+        "beat": "staging",
+        "shot": "Night",
+        "action": "The empty stage shatters into small cubes, toast STAGE DROPPED / SPEED +",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Block Earth",
+        "action": "The capsule circles, toast GOAL REACHED! / ORBIT, speed at the left",
+        "camera": "Locked"
+      }
+    ]
+  }
+}

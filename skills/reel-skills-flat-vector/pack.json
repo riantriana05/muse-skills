@@ -1,0 +1,108 @@
+{
+  "id": "flat-vector",
+  "family": "flat-and-sticker",
+  "title": "Flat vector",
+  "tagline": "Solid colour blocks, no outlines, geometric shapes only.",
+  "best": "The safe default for explainers, tech and product.",
+  "avoid": "Emotional, tactile subjects.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "SVG"
+  ],
+  "cost": "free, local",
+  "motion": "Shapes scale and slide with eased springs; stagger by 3 to 5 frames. No outlines to animate, so keep silhouettes strong.",
+  "rules": [
+    "5 to 7 colours total.",
+    "No gradients except the sky.",
+    "Every shape reads as a silhouette."
+  ],
+  "pitfalls": [
+    "Without outlines, overlapping same-colour shapes disappear. Check contrast.",
+    "Avoid detail."
+  ],
+  "sources": [
+    "mg-styles-15 flat vector",
+    "its-applied-ai.com/r/styles #37 \"Flat Vector\" (paper plane world)"
+  ],
+  "sourceEntry": 37,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "A poster series. Remove the words and each frame still says its sentence through one big shape.",
+    "palette": [
+      {
+        "hex": "#1c2352",
+        "use": "navy"
+      },
+      {
+        "hex": "#3b5bdb",
+        "use": "blue"
+      },
+      {
+        "hex": "#8fb6ff",
+        "use": "sky"
+      },
+      {
+        "hex": "#ffc9a3",
+        "use": "peach"
+      },
+      {
+        "hex": "#ff5147",
+        "use": "red"
+      },
+      {
+        "hex": "#fff6ec",
+        "use": "white"
+      }
+    ],
+    "type": "Segoe UI Black, 50 px captions on navy pills, 128 px numbers.",
+    "light": "None. Depth comes from overlap and from the order of values: light behind, dark in front.",
+    "material": "Solid fills, no outlines, no gradients, no texture. The hull has one darker side band so it stays round.",
+    "camera": "Fixed view with a slow 2 % push per beat.",
+    "transition": "Iris from the focus point of the next scene, 0.5 s.",
+    "sound": "Pulse bed at 110 bpm, one pop per shape that lands.",
+    "hero": 10.6,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Peach sun disc behind the rocket, two blue triangles, navy ground",
+        "action": "Sun scales up, triangles rise, rocket springs in from below",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Blue disc off to the left, open rocket, grid of ten tiles",
+        "action": "Nine tiles flip to sky and peach as the tanks fill, one stays navy",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "White field with a peach sun, sky triangles sinking",
+        "action": "A red and white wedge of flame reaches the bottom edge of the frame, round clouds part",
+        "camera": "World sinks, rocket stays centred"
+      },
+      {
+        "beat": "turn",
+        "shot": "Blue field, horizon as three concentric bands",
+        "action": "A dotted white arc, then one navy arrow pointing right",
+        "camera": "Bands drift left"
+      },
+      {
+        "beat": "staging",
+        "shot": "Field split by a diagonal into red and navy",
+        "action": "The split opens along the joint, the peach half falls, the other climbs into the red",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Navy, white continents on sky blue, thick blue ring",
+        "action": "A peach arc grows along the ring behind the capsule and the number lands on 7.8",
+        "camera": "Slow 2 % push"
+      }
+    ]
+  }
+}

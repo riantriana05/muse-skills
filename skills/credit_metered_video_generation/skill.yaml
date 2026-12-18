@@ -1,0 +1,28 @@
+name: credit_metered_video_generation
+title: Credit Metered Video Generation
+description: Generate video on a credit metered AI tool without overspending by pricing the whole film against the balance and contest rules first and proving one scene before paying for the rest.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:6ecd159a-e190-8a2b-b38f-4f08cdce088e
+  - message:5625ef3a-1cc5-859c-97fd-3f653cfc1f8a
+  - message:50f7d475-bd19-4594-a5d8-e3ad3751ab1d
+  - message:21473c48-c586-4288-9784-a22da66f8d92
+  - message:3ea13a8a-5e86-468b-a862-5d37eadb28c0
+  - message:9f837706-fe1e-4d78-a4a0-13f30089fc72
+  - message:a5b461a2-58a7-48bf-a372-2a5de6baa71c
+  - message:3fb26c14-baa0-4060-b308-6c4575844fe1
+  - message:a8c84f2c-31f0-4cc7-bd55-e62d8eea2f9d
+  - message:fa645486-c341-4f1e-930f-452fc1af3887
+  - message:54231e70-aef0-4b8b-aeb1-754a29c93c3a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next 5 credit metered video generation tasks, the account identity, balance, maximum seconds per generation, credits per second by resolution, planning fees, total cost for the target and minimum qualifying duration and shortfall are all stated before any prompt submission or generation spend, zero captcha or user assigned claim steps are taken over after a general continue message, and every proof scene reports the actual deduction and balance read back, versus a master prompt promised before the 45 second cap and per second price were known, a planning fee discovered after submission, a claim click that hit a captcha, and a proof balance estimate that missed the planning fee on 2026-12-17 to 2026-12-18.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-17 a contest film was built as 15 per clip prompts until the user asked how to copy the prompt (message:6ecd159a-e190-8a2b-b38f-4f08cdce088e) and why it could not all generate together (message:5625ef3a-1cc5-859c-97fd-3f653cfc1f8a), which produced one master prompt. The user then ordered generation (message:50f7d475-bd19-4594-a5d8-e3ad3751ab1d) and reminded Muse of the contest rules (message:21473c48-c586-4288-9784-a22da66f8d92). Only inside the tool did it emerge that the signed in account was not the expected one, the balance was 100 bonus credits, the required model capped at 45 seconds per generation, and submitting the master prompt charged a 5 credit planning fee before the per second price showed the 150 second film needed 1050 credits at 480p. The user approved using that account (message:3ea13a8a-5e86-468b-a862-5d37eadb28c0), ordered reward claims and a balance check (message:9f837706-fe1e-4d78-a4a0-13f30089fc72), then said the verify claim step was theirs (message:a5b461a2-58a7-48bf-a372-2a5de6baa71c) after a claim click had already hit a captcha. A later general continue message (message:3fb26c14-baa0-4060-b308-6c4575844fe1) was taken as permission to finish the claims including the captcha, and the user then said the reward was claimed and only the video remained (message:a8c84f2c-31f0-4cc7-bd55-e62d8eea2f9d) while the balance still covered only about 17 seconds. The user had to order the cheapest price check before deciding (message:fa645486-c341-4f1e-930f-452fc1af3887) and then a Scene 1 proof only (message:54231e70-aef0-4b8b-aeb1-754a29c93c3a), whose balance estimate missed the 5 credit agent fee. Skill search returns exact design routing and generic video packs but nothing on credit pricing, reward claims, subscription strings or proof scene budgeting, so this new managed skill covers only that method.'
+  review_after: 2027-01-16T19:29:00.000000+00:00
+  reviewed_at: 2026-12-17T19:29:00.000000+00:00

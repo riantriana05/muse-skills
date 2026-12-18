@@ -1,0 +1,111 @@
+{
+  "id": "bar-race",
+  "family": "data-and-charts",
+  "title": "Bar chart race",
+  "tagline": "Bars overtake each other step by step while the year ticks as a huge ghost number.",
+  "best": "Rankings over time: brands, countries, launches per agency.",
+  "avoid": "Fewer than 3 entities or fewer than 6 time steps.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames (HTML + GSAP)",
+    "plain JS interpolation (D3 optional)"
+  ],
+  "cost": "free, local, CPU only",
+  "motion": "Interpolate value and rank between keyframes with a cubic ease. Bars reorder with a vertical spring. The year steps forward on a fixed cadence of 0.5 to 0.8 s.",
+  "rules": [
+    "Maximum 6 bars on a phone.",
+    "Colour by entity, never by rank.",
+    "The value label rides the bar end.",
+    "Year as a 25% opacity ghost number, bottom right."
+  ],
+  "pitfalls": [
+    "Do not re-sort every frame. Interpolate rank, do not sort per frame, or bars jitter.",
+    "More than about 12 steps in 15 s is unreadable."
+  ],
+  "sources": [
+    "bar-chart-race pattern (D3 / Remotion / HyperFrames)"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "Fuel, oxygen, weight, height and speed race toward 100%. Who leads tells you which part of the flight you are in.",
+    "palette": [
+      {
+        "hex": "#f6f3ec",
+        "use": "paper"
+      },
+      {
+        "hex": "#1c1b22",
+        "use": "ink and caption plate"
+      },
+      {
+        "hex": "#ff8a2a",
+        "use": "fuel"
+      },
+      {
+        "hex": "#38b6e8",
+        "use": "oxygen"
+      },
+      {
+        "hex": "#7a5cff",
+        "use": "height"
+      },
+      {
+        "hex": "#19b37b",
+        "use": "speed"
+      },
+      {
+        "hex": "#e24a5a",
+        "use": "weight"
+      }
+    ],
+    "type": "Arial Black for the mission clock (190 px at 13% opacity) and strip labels, Bahnschrift bold for bar labels and values.",
+    "light": "None, flat print colour.",
+    "material": "Bars are solid colour with a 12 px rounded end, each with one white pictogram.",
+    "camera": "Fixed view with a slow 2 % push per beat. The strip on top works like a live feed.",
+    "transition": "Hard cut. The race never stops, so a transition would break it.",
+    "sound": "Pulse bass at 124 bpm, tick on key words, thud and white flash at staging.",
+    "hero": 18.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Strip: rocket on a green start line, START left, ORBIT right. Five bars below",
+        "action": "Fuel, oxygen and weight spring to 100%, height and speed sit at 0%",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Strip: rocket lying on its side, tanks open. Two big bars replace the race",
+        "action": "Striped orange and blue bar grows to 90%, a black bar labelled the rocket itself stays at 10%",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Strip: pad with smoke, arrows down and up",
+        "action": "Race clock starts at 0:00, fuel and oxygen begin to shrink",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "turn",
+        "shot": "Strip: dashed arc across a darkening sky",
+        "action": "Height and speed climb, weight drops to second place",
+        "camera": "Slow 2 % push, bars glide past each other"
+      },
+      {
+        "beat": "staging",
+        "shot": "Strip: night sky, stages apart",
+        "action": "Weight bar collapses on the flash, fuel bar refills because the full second stage takes over",
+        "camera": "Slow 2 % push"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Strip: curved Earth with dashed orbit",
+        "action": "Height and speed finish at 100% together, the speed bar gets a black outline and a 7.8 km/s badge",
+        "camera": "Slow 2 % push, hold at 9:00"
+      }
+    ]
+  }
+}

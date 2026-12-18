@@ -1,0 +1,105 @@
+{
+  "id": "map-route",
+  "family": "data-and-charts",
+  "title": "Map route",
+  "tagline": "A glowing route draws across a dark map; pins pop on arrival and an ETA chip updates.",
+  "best": "Journeys, supply chains, flights, launches, anything with a path.",
+  "avoid": "Real borders where accuracy matters, unless you use a real map source.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames map block, MapLibre, or hand-drawn SVG"
+  ],
+  "cost": "free, local",
+  "motion": "The route path draws at constant speed. The camera follows the head with 20% lag. Each pin pops when the head passes it.",
+  "rules": [
+    "Dark base, low-contrast land, one neon route colour.",
+    "Max 4 labels, white cards.",
+    "Round route line caps and a soft outer glow."
+  ],
+  "pitfalls": [
+    "Respect map licences. Use an open tile source or draw an abstract map.",
+    "The preview map is abstract on purpose."
+  ],
+  "sources": [
+    "Finn Blender/HyperFrames notes: Map Route Trace"
+  ],
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "Turn-by-turn navigation to orbit. The app never breaks character: refuel, depart, heading east, drop-off, arrived.",
+    "palette": [
+      {
+        "hex": "#0b1220",
+        "use": "sea"
+      },
+      {
+        "hex": "#18233a",
+        "use": "land"
+      },
+      {
+        "hex": "#2c3d60",
+        "use": "coast"
+      },
+      {
+        "hex": "#39ffb6",
+        "use": "route"
+      },
+      {
+        "hex": "#ffb547",
+        "use": "exhaust and drop-off"
+      },
+      {
+        "hex": "#ffffff",
+        "use": "cards"
+      }
+    ],
+    "type": "Segoe UI, 34 px status bar, white label chips.",
+    "light": "Route glows with a 26 px blur, everything else is flat.",
+    "material": "Vector map with graticule, white cards with 20 to 28 px radius.",
+    "camera": "Map zoom is the camera: 34 px per degree at the pad, 8 over the Atlantic, whole globe at the end. A 2 % push runs under every beat.",
+    "transition": "Crossfade on a matching map, 0.3 s.",
+    "sound": "Lo-fi at 96 bpm, blip per key word, swish per map move.",
+    "hero": 22.9,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Dark coast around the pad",
+        "action": "Zoom in from region to pad, a white pin card with the rocket pops open",
+        "camera": "Zoom 13 to 34"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Same place, dimmed, refuel card on top",
+        "action": "Tank picture and two bars fill, number counts to 90%",
+        "camera": "Very slow zoom"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Pad in the lower middle",
+        "action": "Rocket climbs above its map point, dotted line shows height, smoke spreads on the map",
+        "camera": "Zoom 34 to 22"
+      },
+      {
+        "beat": "turn",
+        "shot": "Open ocean",
+        "action": "Green route grows east, rocket turns from up to along the route",
+        "camera": "Follows the head"
+      },
+      {
+        "beat": "staging",
+        "shot": "Mid Atlantic, Africa ahead",
+        "action": "Lower stage falls off the route and gets its own orange drop-off pin",
+        "camera": "Zoom out slightly"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Whole globe",
+        "action": "Map curls into a ball, the route becomes an orbit passing behind the planet",
+        "camera": "Zoom out, then hold"
+      }
+    ]
+  }
+}

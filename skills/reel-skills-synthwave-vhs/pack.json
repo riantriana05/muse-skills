@@ -1,0 +1,109 @@
+{
+  "id": "synthwave-vhs",
+  "family": "game-and-retro",
+  "title": "Synthwave + VHS",
+  "tagline": "Striped sun, neon grid floor, silhouettes, scanlines, colour fringing and tape noise.",
+  "best": "Music, hype, 80s topics.",
+  "avoid": "Detailed information.",
+  "stack": [
+    "Canvas 2D (kit/story-kit.js)",
+    "FFmpeg"
+  ],
+  "alternatives": [
+    "HyperFrames",
+    "Canvas + per-channel offset post-process"
+  ],
+  "cost": "free, local",
+  "motion": "The grid scrolls toward the camera at a constant speed. Add a tracking band that crosses every 4 s.",
+  "rules": [
+    "Purple to pink sky, yellow to magenta sun with horizontal cuts.",
+    "Magenta grid with glow.",
+    "Cyan accent text.",
+    "4 px RGB offset and scanlines."
+  ],
+  "pitfalls": [
+    "Colour fringing hurts small text; apply it before the text layer.",
+    "Keep contrast high."
+  ],
+  "sources": [
+    "mg-styles-15 synthwave",
+    "its-applied-ai.com/r/styles #4 \"Synthwave\" (Three.js, https://github.com/mrdoob/three.js)"
+  ],
+  "sourceEntry": 4,
+  "authorTested": false,
+  "inferred": false,
+  "direction": {
+    "concept": "The launch as the opening titles of a 1986 TV series recorded off air.",
+    "palette": [
+      {
+        "hex": "#0d0430",
+        "use": "sky top"
+      },
+      {
+        "hex": "#7a2bd6",
+        "use": "violet"
+      },
+      {
+        "hex": "#ff2fa8",
+        "use": "grid and left rim"
+      },
+      {
+        "hex": "#2ff3ff",
+        "use": "right rim and accent"
+      },
+      {
+        "hex": "#ffe14d",
+        "use": "sun top"
+      },
+      {
+        "hex": "#ff8a3c",
+        "use": "sun bottom"
+      }
+    ],
+    "type": "Heavy italic chrome titles with a horizon line in the letters. Captions in capitals, 44 px, glow in pink.",
+    "light": "The sun is behind everything, so the hull is nearly black with a pink rim on the left and a cyan rim on the right.",
+    "material": "Neon lines with a 12 px glow, then the tape: 4 px colour split, scanlines, noise strip at the bottom, tracking band every 4 s.",
+    "camera": "Grid scrolls toward the viewer at constant speed, the camera stays.",
+    "transition": "Tape glitch, 0.3 s.",
+    "sound": "Synth bed at 100 bpm with an arpeggio, tape hiss, sparkle on titles.",
+    "hero": 2.7,
+    "scenes": [
+      {
+        "beat": "pad",
+        "shot": "Striped sun dead centre, rocket in front of it, wire mountains",
+        "action": "Grid runs, ORBIT? title flies in",
+        "camera": "Locked"
+      },
+      {
+        "beat": "tanks",
+        "shot": "Dark grid room, rocket open, tanks in cyan and pink",
+        "action": "An 18-bar meter climbs to 90% from cyan through orange to pink",
+        "camera": "Locked"
+      },
+      {
+        "beat": "liftoff",
+        "shot": "Sun and grid again",
+        "action": "Rings of light run across the floor from the engine, rim light flickers",
+        "camera": "Shake, tracking error"
+      },
+      {
+        "beat": "turn",
+        "shot": "Sun low at the right",
+        "action": "A cyan line follows the rocket, SIDEWAYS slides through the frame",
+        "camera": "Grid turns with the rocket"
+      },
+      {
+        "beat": "staging",
+        "shot": "Starfield",
+        "action": "DROP IT title, the lower silhouette loses its rim light and falls",
+        "camera": "Locked"
+      },
+      {
+        "beat": "orbit",
+        "shot": "Wireframe globe, small sun behind it",
+        "action": "Yellow ring fills behind the capsule, 7.8 KM/S in chrome",
+        "camera": "Locked"
+      }
+    ]
+  }
+}
